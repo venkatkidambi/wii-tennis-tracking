@@ -36,4 +36,4 @@ rtk proxy sh benchmarks/run.sh check
 
 The first command checks the standalone interface, source equivalence, historical synchronization, M8 reports and all 60 RGB sequences. It needs the local recordings and existing FFmpeg. The second opens isolated Metal sessions for a scripting smoke test, validation and a matched 1× baseline/live pair. Use `all` for the original uncapped and normal-speed repeated benchmark. Only validation reads game-specific telemetry or saves diagnostic stills. See [regression results](benchmarks/README.md).
 
-The local toolchain, game, user data, generated builds, large recordings and model weights are outside Git. A fresh checkout alone cannot reproduce dataset or gameplay tests.
+The `vision-v1.0` checkpoint excludes the local toolchain, game, user data, generated builds, large recordings, bulk experimental tables and model weights. A fresh checkout needs the [local data listed in the archive index](archive/INDEX.md) for full replay.

@@ -12,24 +12,46 @@ __pycache__/
 *.app/
 .venv/
 
-# Keep the original data locally. Track manifests, tables and selected stills.
+# Keep the original data locally. Track manifests, summaries and selected stills.
 /archive/**/frames/
 /archive/milestone7/clips/
 /archive/milestone3/*/gx.bin
+/archive/milestone7/telemetry/*/camera.csv
+/archive/milestone7/telemetry/*/draws.csv
+/archive/milestone7/telemetry/*/samples.csv
+/archive/milestone7/results/frames.csv
+/archive/milestone7/results/labels.csv
+/archive/milestone7/results/tracks.csv
+/archive/milestone7.2/results/frames.csv
+/archive/milestone7.2/results/tracks.csv
+/archive/milestone7.3/results/frames.csv
+/archive/milestone7.3/results/serial-updates.csv
+/archive/milestone7.3/results/*/labels.csv
+/archive/milestone7.3/results/*/tracks.csv
+
+# Video, raw pixels, disc images and model weights
 *.mkv
 *.mp4
 *.mov
 *.avi
+*.m4v
+*.webm
 *.rgb
 *.bgra
 *.rvz
 *.iso
 *.wbfs
+*.gcm
+*.gcz
+*.wia
+*.ciso
+*.wad
 *.pt
 *.pth
 *.ckpt
 *.safetensors
 *.onnx
 *.tflite
+*.h5
 *.npz
 *.npy

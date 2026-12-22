@@ -1,0 +1,33 @@
+boot groups ['H1', 'H2', 'T1', 'T2', 'T3', 'T4', 'V1', 'V2'] unique states 80 shots 64
+source exclusions {'duplicate opponent shot': 19, 'no live crossing': 14}
+fixed training wins {0: 9, 12: 11, 24: 9, 36: 9, 48: 9, 60: 12} selected 60
+vision training wins {23: 20, 27: 20, 32: 11, 40: 0, 50: 1, 58: 24} selected 58
+train shots 32 sides {'R': 16, 'L': 16} oracle 28 (87.50%)
+unreturnable T1R-20 T2R-20 T4R-19 T4L-20
+random 39/128 overall 30.47%, returnable 39/112 (34.82%), gap 57.03 pp
+fixed 12/32 overall 37.50%, returnable 12/28 (42.86%), gap 50.00 pp
+vision 24/32 overall 75.00%, returnable 24/28 (85.71%), gap 12.50 pp
+trials {'control': 32, 'controller': 393, 'repeat': 32, 'oracle': 49} outcomes {'miss': 261, 'live_landing': 153, 'fault': 61, 'opponent_reply': 31}
+506 physical episodes in 572.21 summed seconds, 0.884 episodes/s, 72.91 VI/s, reset median 274.70 ms, peak process 1361.2 MiB
+validation shots 16 sides {'R': 8, 'L': 8} oracle 15 (93.75%)
+unreturnable V2R-20
+random 21/64 overall 32.81%, returnable 21/60 (35.00%), gap 60.94 pp
+fixed 7/16 overall 43.75%, returnable 7/15 (46.67%), gap 50.00 pp
+vision 15/16 overall 93.75%, returnable 15/15 (100.00%), gap 0.00 pp
+trials {'control': 16, 'controller': 83, 'repeat': 16, 'oracle': 9} outcomes {'miss': 56, 'live_landing': 56, 'fault': 12}
+124 physical episodes in 187.62 summed seconds, 0.661 episodes/s, 65.20 VI/s, reset median 348.14 ms, peak process 1205.8 MiB
+held shots 16 sides {'R': 8, 'L': 8} oracle 15 (93.75%)
+unreturnable H2R-20
+random 22/64 overall 34.38%, returnable 22/60 (36.67%), gap 59.38 pp
+fixed 6/16 overall 37.50%, returnable 6/15 (40.00%), gap 56.25 pp
+vision 13/16 overall 81.25%, returnable 13/15 (86.67%), gap 12.50 pp
+trials {'control': 16, 'controller': 84, 'repeat': 16, 'oracle': 9} outcomes {'miss': 54, 'live_landing': 56, 'fault': 15}
+125 physical episodes in 189.75 summed seconds, 0.659 episodes/s, 64.80 VI/s, reset median 357.59 ms, peak process 1162.4 MiB
+all shots 64 sides {'R': 32, 'L': 32} oracle 58 (90.62%)
+unreturnable T1R-20 T2R-20 T4R-19 T4L-20 V2R-20 H2R-20
+random 82/256 overall 32.03%, returnable 82/232 (35.34%), gap 58.59 pp
+fixed 25/64 overall 39.06%, returnable 25/58 (43.10%), gap 51.56 pp
+vision 52/64 overall 81.25%, returnable 52/58 (89.66%), gap 9.38 pp
+trials {'control': 64, 'controller': 560, 'repeat': 64, 'oracle': 67} outcomes {'miss': 371, 'live_landing': 265, 'fault': 88, 'opponent_reply': 31}
+755 physical episodes in 949.58 summed seconds, 0.795 episodes/s, 69.76 VI/s, reset median 298.58 ms, peak process 1361.2 MiB
+RL3_PASS

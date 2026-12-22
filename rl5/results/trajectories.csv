@@ -1,0 +1,65 @@
+key,boot,side,gate,legal_delays,front,back,successful_delays,oracle,dqn_case,uniform_successes_in_span,dqn_delay,dqn_wins,dqn_contacts,dqn_reasons,vision_delay,vision_wins,vision_contacts,vision_reasons,fixed_delay,fixed_wins,fixed_contacts,fixed_reasons,random_delay,random_wins,random_contacts,random_reasons
+F1R-17,F1,R,-44,82,,50-64,15,1,back,15,59,1,back,live_landing,62,1,back,live_landing,60,1,back,live_landing,-1 36 11 62,1,none none none back,miss miss miss live_landing
+F1R-20,F1,R,40,8,,,0,0,unreturnable,0,1,0,none,miss,-1,0,none,miss,-1,0,none,miss,-1 -1 -1 -1,0,none none none none,miss miss miss miss
+F1R-24,F1,R,-12,72,,40-54,15,1,back,15,50,1,back,live_landing,52,1,back,live_landing,60,0,back,fault,-1 49 65 23,1,none back back none,miss live_landing fault miss
+F1R-16,F1,R,12,66,0-7,34-49,24,1,front,24,3,1,front,live_landing,45,1,back,live_landing,60,0,back,fault,13 -1 56 56,0,none none back back,miss miss fault fault
+F1L-24,F1,L,40,76,0-1,29-58,32,1,front,32,0,1,front,live_landing,58,1,back,live_landing,60,0,back,fault,8 75 9 12,0,front none none none,fault miss miss miss
+F1L-16,F1,L,-12,101,11-26,54-83,46,1,front,46,18,1,front,live_landing,83,1,back,live_landing,60,1,back,live_landing,45 40 50 51,0,none none none none,miss miss miss miss
+F1L-18,F1,L,12,90,0-15,43-72,46,1,front,46,7,1,front,live_landing,72,1,back,live_landing,60,1,back,live_landing,15 17 69 79,2,front front back back,live_landing fault live_landing fault
+F1L-15,F1,L,-44,114,24-38,67-96,45,1,front,38,31,1,front,live_landing,95,1,back,live_landing,60,0,none,miss,60 57 44 13,0,none none front none,miss miss fault miss
+F2R-24,F2,R,40,70,0-10,23-28 40-56,34,1,front,34,2,1,front,opponent_reply,51,1,back,opponent_reply,60,0,back,fault,28 16 15 52,2,back none none back,live_landing miss miss opponent_reply
+F2R-16,F2,R,-12,92,10-31,46-50 62-79,45,1,front,45,14,1,front,opponent_reply,73,1,back,opponent_reply,60,0,back,fault,62 54 66 29,3,back back back front,live_landing fault live_landing opponent_reply
+F2R-18,F2,R,12,82,0-21,35-40 52-68,45,1,front,45,4,1,front,opponent_reply,63,1,back,opponent_reply,60,1,back,live_landing,28 37 -1 76,1,none back none back,miss live_landing miss fault
+F2R-15,F2,R,-44,105,23-42,59-62 75-92,42,1,front,39,26,1,front,opponent_reply,86,1,back,opponent_reply,60,1,back,live_landing,26 28 12 12,2,front front none none,opponent_reply opponent_reply miss miss
+F2L-16,F2,L,-12,97,6-29,51-79,53,1,front,53,16,1,front,opponent_reply,80,0,back,fault,60,1,back,live_landing,19 41 61 73,3,front none back back,opponent_reply miss live_landing live_landing
+F2L-19,F2,L,12,93,3-19,49-64,33,1,front,33,6,1,front,live_landing,38,0,back,fault,60,1,back,live_landing,7 49 39 64,3,front back back back,live_landing live_landing fault live_landing
+F2L-18,F2,L,-44,111,20-43,64-93,54,1,front,50,29,1,front,live_landing,93,1,back,live_landing,60,0,none,miss,25 56 72 82,3,front none back back,live_landing miss live_landing live_landing
+F2L-15,F2,L,40,72,0-4,25-54,35,1,back,35,38,1,back,live_landing,54,1,back,live_landing,60,0,back,fault,65 34 28 44,3,none back back back,miss live_landing live_landing live_landing
+F3R-24,F3,R,-12,69,0-10,43-54,23,1,back,23,46,1,back,live_landing,49,1,back,live_landing,60,0,back,fault,-1 22 11 57,0,none none none back,miss miss miss fault
+F3R-16,F3,R,12,60,0,31-44,15,1,back,15,39,1,back,live_landing,41,1,back,live_landing,-1,0,none,miss,51 50 -1 -1,0,back back none none,fault fault miss miss
+F3R-18,F3,R,-44,78,11-18,49-62,22,1,back,22,57,1,back,live_landing,59,1,back,live_landing,60,1,back,live_landing,2 4 69 2,0,none none back none,miss miss fault miss
+F3R-15,F3,R,40,49,,21-34,14,1,back,14,29,1,back,live_landing,30,1,back,live_landing,-1,0,none,miss,45 47 -1 15,0,none none none none,miss miss miss miss
+F3L-19,F3,L,12,87,0-11,48-72,37,1,front,37,4,1,front,live_landing,66,1,back,live_landing,60,1,back,live_landing,82 85 9 83,1,none none front none,miss miss live_landing miss
+F3L-18,F3,L,-44,108,17-38,80-94,37,1,front,32,31,1,front,live_landing,91,1,back,live_landing,60,0,none,miss,57 45 21 11,1,none none front none,miss miss live_landing miss
+F3L-15,F3,L,40,72,0-1,44-57,16,1,gap,16,41,0,back,fault,54,1,back,live_landing,60,0,back,fault,19 69 29 61,0,none none back back,miss miss fault fault
+F3L-25,F3,L,-12,96,4-25,68-76 78-81,35,1,front,35,17,1,front,live_landing,78,1,back,live_landing,60,0,back,fault,1 37 19 49,1,none none front none,miss miss live_landing miss
+F4R-16,F4,R,12,71,0-11,25 40-55,29,1,back,29,50,1,back,live_landing,51,1,back,live_landing,60,0,back,fault,8 -1 25 21,2,front none back none,live_landing miss live_landing miss
+F4R-19,F4,R,-44,85,7-25,60-72,32,1,back,32,61,1,back,live_landing,62,1,back,live_landing,60,1,back,live_landing,50 77 29 37,0,back none none none,fault miss miss miss
+F4R-18,F4,R,40,63,0,42-56,16,1,gap,16,41,0,back,fault,42,1,back,live_landing,60,0,none,miss,-1 54 55 -1,2,none back back none,miss opponent_reply opponent_reply miss
+F4R-15,F4,R,-12,80,0-20,49-64,37,1,back,37,59,1,back,live_landing,59,1,back,live_landing,60,1,back,live_landing,26 30 3 43,1,none none front none,miss miss live_landing miss
+F4L-17,F4,L,-44,105,15-34,62-88,47,1,front,47,26,1,front,live_landing,87,1,back,live_landing,60,0,none,miss,41 58 9 64,1,none none none back,miss miss miss live_landing
+F4L-24,F4,L,40,66,,23-49,27,1,back,27,37,1,back,live_landing,48,1,back,live_landing,60,0,none,miss,11 12 13 24,1,none none none back,miss miss miss live_landing
+F4L-16,F4,L,-12,91,0-20,48-74,48,1,front,48,13,1,front,live_landing,73,1,back,live_landing,60,1,back,live_landing,67 10 47 83,2,back front none none,live_landing live_landing miss miss
+F4L-18,F4,L,12,80,0-9,37-63,37,1,front,37,1,1,front,live_landing,62,1,back,live_landing,60,1,back,live_landing,62 72 25 47,2,back none none back,live_landing miss miss live_landing
+F5R-19,F5,R,-44,86,2-6 12-29,52-62,34,1,back,34,61,1,back,live_landing,45,0,back,fault,60,1,back,live_landing,21 32 17 4,3,front none front front,live_landing miss live_landing live_landing
+F5R-18,F5,R,40,63,0-3,15-16 18 31-47,24,1,back,24,40,1,back,live_landing,42,1,back,live_landing,60,0,none,miss,-1 -1 -1 37,1,none none none back,miss miss miss live_landing
+F5R-15,F5,R,-12,71,0-12,45-55,24,1,gap,24,14,0,none,miss,49,1,back,live_landing,60,0,back,fault,32 66 33 41,0,none none none back,miss miss miss fault
+F5R-25,F5,R,12,74,0-14,27-28 43-58,33,1,front,33,5,1,front,live_landing,54,1,back,live_landing,60,0,back,fault,14 18 34 51,2,front none none back,live_landing miss miss live_landing
+F5L-20,F5,L,40,22,,,0,0,unreturnable,0,0,0,front,fault,-1,0,none,miss,-1,0,none,miss,20 9 -1 2,0,none front none front,miss fault miss fault
+F5L-24,F5,L,-12,98,6-25,66 68-82,36,1,front,36,18,1,front,live_landing,80,1,back,live_landing,60,0,back,fault,35 9 29 86,1,none front front back,miss live_landing fault fault
+F5L-16,F5,L,12,89,0-17,59-74,34,1,front,34,8,1,front,live_landing,71,1,back,live_landing,60,1,back,live_landing,76 75 21 12,1,back back none front,fault fault miss live_landing
+F5L-18,F5,L,-44,112,21-40,80 82-97,37,1,front,29,31,1,front,live_landing,94,1,back,live_landing,60,0,none,miss,78 71 75 24,1,back back back front,fault fault fault live_landing
+F6R-17,F6,R,40,52,,30-39,10,1,early,10,0,0,none,miss,32,1,back,live_landing,-1,0,none,miss,-1 -1 -1 48,0,none none none none,miss miss miss miss
+F6R-20,F6,R,-12,27,,,0,0,unreturnable,0,24,0,none,miss,26,0,none,miss,-1,0,none,miss,-1 21 -1 13,0,none none none none,miss miss miss miss
+F6R-24,F6,R,12,61,0-1,40-49,12,1,gap,12,39,0,back,fault,42,1,back,live_landing,60,0,none,miss,48 48 34 -1,2,back back back none,live_landing live_landing fault miss
+F6R-16,F6,R,-44,80,4-20,58-67,27,1,back,27,59,1,back,live_landing,60,1,back,live_landing,60,1,back,live_landing,22 56 66 14,2,none back back front,miss fault live_landing live_landing
+F6L-24,F6,L,-12,97,6-22,51-80,47,1,front,47,15,1,front,live_landing,79,1,back,live_landing,60,1,back,live_landing,0 50 5 18,1,none none none front,miss miss miss live_landing
+F6L-16,F6,L,12,87,0-12,41-70,43,1,front,43,5,1,front,live_landing,69,1,back,live_landing,60,1,back,live_landing,51 42 52 51,4,back back back back,live_landing live_landing live_landing live_landing
+F6L-19,F6,L,-44,120,12-17 29-41,78-102 105-107,47,1,front,31,33,1,front,live_landing,101,1,back,live_landing,60,0,none,miss,6 61 87 46,1,none none back front,miss miss live_landing fault
+F6L-18,F6,L,40,72,,26-55,30,1,back,30,40,1,back,live_landing,54,1,back,live_landing,60,0,back,fault,-1 36 34 32,3,none back back back,miss live_landing live_landing live_landing
+F7R-24,F7,R,-12,97,15-26,40-49 54-72,41,1,front,41,16,1,front,live_landing,71,1,back,live_landing,60,1,back,live_landing,4 38 56 54,2,none back back back,miss fault live_landing live_landing
+F7R-16,F7,R,12,63,0-3,39-48,14,1,back,14,42,1,back,live_landing,42,1,back,live_landing,60,0,none,miss,23 -1 22 21,0,none none none none,miss miss miss miss
+F7R-18,F7,R,-44,82,4-21,58-66,27,1,back,27,59,1,back,live_landing,61,1,back,live_landing,60,1,back,live_landing,70 67 61 11,2,back back back front,fault fault live_landing live_landing
+F7R-15,F7,R,40,53,,28-37,10,1,back,10,32,1,back,live_landing,31,1,back,live_landing,-1,0,none,miss,26 29 -1 3,1,back back none none,fault live_landing miss miss
+F7L-16,F7,L,12,87,0-13,41-69,43,1,front,43,5,1,front,live_landing,69,1,back,live_landing,60,1,back,live_landing,9 26 24 13,2,front none none front,live_landing miss miss live_landing
+F7L-19,F7,L,-44,54,8-9 26-29,,6,1,front,6,9,1,front,live_landing,-1,0,none,miss,-1,0,none,miss,-1 32 18 7,0,none front none none,miss fault miss miss
+F7L-18,F7,L,40,74,0,28-56,30,1,back,30,42,1,back,live_landing,56,1,back,live_landing,60,0,back,fault,-1 56 29 -1,2,none back back none,miss live_landing live_landing miss
+F7L-15,F7,L,-12,98,8-24,51-80,47,1,front,47,16,1,front,live_landing,80,1,back,live_landing,60,1,back,live_landing,9 7 21 74,3,front none front back,live_landing miss live_landing live_landing
+F8R-24,F8,R,12,63,0-5,34-47,20,1,front,20,3,1,front,live_landing,44,1,back,live_landing,60,0,none,miss,25 8 21 37,1,none none none back,miss miss miss live_landing
+F8R-16,F8,R,-44,83,11-25,54-68,30,1,back,30,62,1,back,live_landing,64,1,back,live_landing,60,1,back,live_landing,54 55 -1 50,2,back back none none,live_landing live_landing miss miss
+F8R-19,F8,R,40,7,,,0,0,unreturnable,0,0,0,none,miss,-1,0,none,miss,-1,0,none,miss,-1 -1 -1 -1,0,none none none none,miss miss miss miss
+F8R-18,F8,R,-12,72,0-14,43-57,30,1,back,30,50,1,back,live_landing,54,1,back,live_landing,60,0,back,fault,-1 43 46 39,2,none back back none,miss live_landing live_landing miss
+F8L-19,F8,L,-44,55,27-30,,4,1,early,4,3,0,none,miss,-1,0,none,miss,-1,0,none,miss,33 -1 6 -1,0,front none none none,fault miss miss miss
+F8L-18,F8,L,40,73,0-1,32-33 36-56,25,1,back,25,41,1,back,live_landing,54,1,back,live_landing,60,0,back,fault,64 -1 -1 -1,0,none none none none,miss miss miss miss
+F8L-15,F8,L,-12,103,11-33,63-86,47,1,front,47,20,1,front,opponent_reply,84,1,back,opponent_reply,60,0,back,fault,22 47 20 48,2,front none front none,opponent_reply miss opponent_reply miss
+F8L-25,F8,L,12,87,0-13,44-71,42,1,front,42,8,1,front,live_landing,70,1,back,live_landing,60,1,back,live_landing,70 34 -1 56,2,back none none back,live_landing miss miss live_landing

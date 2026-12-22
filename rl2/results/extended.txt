@@ -1,0 +1,47 @@
+case delay terminal_VI reward evidence evidence_VI matching_observations far_landing_VI landing_to_graphic_VIs
+A-17 -1 85 -1 graphic 87 True None None
+A-17 0 39 -1 graphic 41 True 38 3
+A-17 4 45 -1 graphic 47 True 44 3
+A-17 14 62 1 reply 86 True 59 140
+A-17 25 85 -1 graphic 87 True None None
+A-17 41 85 -1 graphic 87 True None None
+A-17 55 137 -1 graphic 139 True 135 4
+A-17 64 145 1 reply 162 True 142 no_graphic
+A-17 73 85 -1 graphic 87 True None None
+A-20 -1 10 -1 graphic 12 True None None
+A-20 0 10 -1 graphic 12 True None None
+B-17 -1 78 -1 graphic 80 True None None
+B-17 0 41 1 graphic 79 True 38 41
+B-17 4 48 1 reply 71 True 45 161
+B-17 14 64 1 graphic 100 True 61 39
+B-17 25 78 -1 graphic 80 True None None
+B-17 41 78 -1 graphic 80 True None None
+B-17 55 135 1 reply 148 True 132 no_graphic
+B-17 64 140 -1 graphic 142 True 139 3
+B-17 73 78 -1 graphic 80 True None None
+C-17 -1 102 -1 graphic 104 True None None
+C-17 0 56 -1 graphic 58 True 54 4
+C-17 4 102 -1 graphic 104 True None None
+C-17 14 62 1 reply 86 True 59 no_graphic
+C-17 25 76 1 reply 97 True 73 no_graphic
+C-17 41 102 -1 graphic 104 True None None
+C-17 55 137 -1 graphic 139 True 136 3
+C-17 64 102 -1 graphic 104 True None None
+C-17 73 151 -1 graphic 153 True 150 3
+C-20 -1 10 -1 graphic 12 True None None
+C-20 0 10 -1 graphic 12 True None None
+D-17 -1 79 -1 graphic 81 True None None
+D-17 0 79 -1 graphic 81 True None None
+D-17 4 79 -1 graphic 81 True None None
+D-17 14 69 1 reply 87 True 66 137
+D-17 25 79 -1 graphic 81 True None None
+D-17 41 79 -1 graphic 81 True None None
+D-17 55 133 1 reply 150 True 130 no_graphic
+D-17 64 140 -1 graphic 142 True 139 3
+D-17 73 146 -1 graphic 148 True 145 3
+D-20 -1 4 -1 graphic 6 True None None
+D-20 0 4 -1 graphic 6 True None None
+opponent reply before graphic vs online {(-1, -1): 32, (1, 1): 8, (-1, 1): 2}
+observation streams matched through terminal 42 of 42
+RL2_EXTENDED_REPLAY_PASS
+Review outcomes lacking independent agreement: 2

@@ -11,6 +11,32 @@ __pycache__/
 *.o
 *.app/
 .venv/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.env.*
+*.env
+*.env.local
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+credentials*.json
+credentials.*
+*credentials.json
+token.json
+tokens.json
+id_rsa
+id_ed25519
+secrets.*
+.netrc
+.aws/
+.ssh/
+*.log
+*.part
 
 # Keep the original data locally. Track manifests, summaries and selected stills.
 /archive/**/frames/
@@ -28,6 +54,36 @@ __pycache__/
 /archive/milestone7.3/results/serial-updates.csv
 /archive/milestone7.3/results/*/labels.csv
 /archive/milestone7.3/results/*/tracks.csv
+/rl2/results/calls/*.png
+
+# Native guest and controller data, captured streams and experiment libraries
+User/
+Wii/
+StateSaves/
+profiles/
+recordings/
+datasets/
+*.z
+*.dz
+*.sav
+*.raw
+*.state
+*.s[0-9][0-9]
+*.gci
+*.dtm
+*.dol
+*.elf
+*.nkit
+*.wbf[0-9]
+*.yuv
+*.rgba
+*.rgb24
+*.wii
+*.rom
+*.wbfs.tmp
+*.savestate
+*.ckpt.tmp
+*.bin
 
 # Video, raw pixels, disc images and model weights
 *.mkv
@@ -49,6 +105,8 @@ __pycache__/
 *.pt
 *.pth
 *.ckpt
+!/checkpoints/rl4/best.ckpt
+!/checkpoints/rl4/latest.ckpt
 *.safetensors
 *.onnx
 *.tflite

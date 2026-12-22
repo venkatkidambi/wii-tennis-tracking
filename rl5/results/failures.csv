@@ -1,0 +1,11 @@
+key,category,delay,reason,contact,probe_age,source,kinematic,u_px,v_px,size_px,dv_s,Q_wait,Q_swing,margin,prior_max,nearest_success,delay_minus_nearest,earlier_wins,later_wins,earlier_best_margin,earlier_invalid
+F1R-20,unreturnable,1,miss,none,1,measured,1,46.47,210.73,9.37,1.021,-0.746756,-0.686925,0.059831,-0.05827,,,0,0,,0
+F3L-15,gap,41,fault,back,41,measured,1,311.35,217.35,12.34,0.275,1.100672,1.136375,0.035703,-0.177429,44,-3,2,14,-0.35947,0
+F4R-18,gap,41,fault,back,41,measured,1,340.37,260.43,12.86,0.52,1.066614,1.119853,0.053239,-0.153788,42,-1,1,15,-0.932702,0
+F5R-15,gap,14,miss,none,14,measured,1,293.29,152.06,8.33,0.691,0.726565,0.856682,0.130117,-0.296544,12,2,13,11,-0.417615,0
+F5L-20,unreturnable,0,fault,front,0,measured,1,507.07,119.16,8.36,0.319,-0.298844,0.316737,0.61558,,,,0,0,,0
+F6R-17,early,0,miss,none,0,measured,1,299.88,173.22,8.53,0.821,0.700838,0.87363,0.172792,,30,-30,0,10,,0
+F6R-20,unreturnable,24,miss,none,24,measured,1,67.06,252.14,10.38,1.279,-1.077569,-1.049011,0.028558,-0.003972,,,0,0,,0
+F6R-24,gap,39,fault,back,39,measured,1,341.56,255.21,12.24,0.575,0.972396,1.102413,0.130017,-0.093988,40,-1,2,10,-0.433686,0
+F8R-19,unreturnable,0,miss,none,0,measured,1,48.94,207.45,9.62,0.98,-0.815241,-0.677881,0.13736,,,,0,0,,0
+F8L-19,early,3,miss,none,3,measured,1,487.8,106.35,6.46,0.048,-0.078069,-0.001537,0.076532,-0.29205,27,-24,0,4,,0

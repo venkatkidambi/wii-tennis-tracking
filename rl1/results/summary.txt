@@ -1,0 +1,40 @@
+boot episode wait seed_index scored correct wrong abstain kinematic_valid
+boot1 1 20 2 208 168 0 40 134
+boot1 2 17 2 241 226 0 15 206
+boot1 3 22 2 208 170 0 38 146
+boot1 4 25 2 241 234 0 7 212
+boot2 1 20 2 208 178 0 30 159
+boot2 2 17 2 241 228 0 13 195
+boot2 3 22 2 208 183 0 25 154
+boot2 4 25 2 241 229 0 12 200
+boot3 1 20 2 241 234 0 7 215
+boot3 2 17 2 241 231 0 10 210
+boot3 3 22 2 241 211 0 30 180
+boot3 4 25 2 241 233 0 8 206
+{'total': 2892, 'scored': 2760, 'abstain': 235, 'before': 2692, 'seed': 12, 'correct': 2525, 'wrong': 0, 'pre_correct': 2525, 'pre_wrong': 0, 'seed_ok': 12, 'measured': 2457, 'valid': 2217, 'verified': 16, 'reinit': 17, 'invalid': 132, 'unscored_emissions': 48, 'replays': 2892, 'hash_diff': 1, 'vector_diff': 0, 'meta_diff': 0, 'continued': 23}
+metric                           n       mean        rms        p95        max
+position_px                   2525     0.5365     0.6045     0.9613     2.7577
+seed_px                         12     0.7489     0.7489     0.7489     0.7489
+width_proxy_px                2525     0.5183     0.5974     1.0207     2.7865
+measured_px                   2457     0.5370     0.6004     0.9506     2.7577
+velocity_px_s                 2210    28.2878    67.3576   162.1356   858.5526
+acceleration_px_s2            2210  1400.5719  4655.6280  6595.2409 80507.6363
+width_rate_proxy_px_s         2210     8.6954    11.6829    23.9455    65.7516
+other_velocity_px_s           2158    23.4231    53.3415   112.5756   387.4175
+other_acceleration_px_s2      2158   898.0949  2159.6016  5111.2465 16229.0834
+abrupt_velocity_px_s            52   230.1746   273.3935   579.4509   858.5526
+abrupt_acceleration_px_s2       52 22253.3671 26974.6380 48344.0395 80507.6363
+verified_px                     16     0.9557     1.1663     2.4025     2.4025
+reinit_px                       17     0.4103     0.6636     2.3816     2.3816
+continued_px                    23     0.1746     0.1991     0.3333     0.3432
+rgb_wall_ms                      9     8.4811     8.4816     8.7177     8.7177
+rgb_cpu_ms                       9     5.2423     5.2437     5.4866     5.4866
+peak_MiB                        18   987.5981   987.7082  1013.2500  1013.2500
+vision_wall_ms                   9     8.4285     8.4286     8.4696     8.4696
+vision_cpu_ms                    9     5.2402     5.2423     5.4419     5.4419
+vision_us                     2169   111.1341   174.6906   441.1670   654.6250
+init_us                         27   421.2901   422.5417   478.7920   540.0000
+post_init_us                  2142   107.2245   169.2659   440.5000   654.6250
+rgb 117.909 VI/s
+vision 118.645 VI/s
+RL1_PASS RGB hash differences 1/2892

@@ -1,0 +1,23 @@
+case  control_VIs  successes  misses  faults  inclusive delay windows (VI)
+A-17 85 26 37 22 5-20 58-67
+A-20 10 0 10 0 none
+B-17 78 31 34 13 0-18 52-63
+C-17 102 37 38 27 14-37 77-89
+C-20 10 0 10 0 none
+D-17 79 24 43 12 10-19 50-63
+D-20 4 0 4 0 none
+0x91c21880 successful contacts 69, Z 5.64..68.07, delay from command 5..10 VIs
+0x91c3c600 successful contacts 49, Z 123.11..163.78, delay from command 7..12 VIs
+unique outcomes including controls {'miss': 183, 'fault': 74, 'live_landing': 118}
+first result cue after terminal (VI), unique {2: 257, None: 118}
+reference vs online, unique {(-1, -1): 257, (1, 1): 118}
+reference vs online, including replays {(-1, -1): 278, (1, 1): 126}
+counts {'replays': 29, 'same_digest': 29, 'same_terminal': 29, 'same_trace': 29, 'swings': 368, 'wins': 118}
+resets 404 peak MiB 1270.09
+first reset per key ms n=7 mean=1944.81 median=1908.35 p95=2170.30
+all reset ms n=404 mean=298.16 median=247.84 p95=485.23
+all 0.933 episodes/s, 85.26 VI/s including resets
+cached reset ms n=397 mean=269.12 median=246.94 p95=447.15
+cached 0.954 episodes/s, 87.82 VI/s including resets
+active VI/s 118.11
+RL2_PASS

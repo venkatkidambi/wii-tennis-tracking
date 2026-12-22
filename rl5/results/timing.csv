@@ -1,0 +1,5 @@
+method,swings,no_swing,delay_q1,delay_median,delay_q3,miss,fault,timeout,front_wins,front_median,back_wins,back_median
+dqn,64,0,6.75,25.0,41.0,6,4,0,32,13.5,22,48.0
+vision,59,5,49.0,60.0,73.0,1,3,0,0,,55,61
+fixed,54,10,60.0,60.0,60.0,12,18,0,0,,24,60.0
+random,213,43,19.0,36.0,56.0,96,36,0,29,15,52,52.0

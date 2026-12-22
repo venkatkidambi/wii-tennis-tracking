@@ -1,0 +1,5 @@
+method,episodes,immediate,censored,mean_resolved,median_resolved,p95_resolved,absent_outputs
+dic,48,0,12,1.6666666666666667,2.0,2.25,0
+blend,48,22,12,0.5555555555555556,0.0,2.25,0
+motion,48,35,12,0.08333333333333333,0.0,0.0,12
+verified,48,22,12,0.5555555555555556,0.0,2.25,0

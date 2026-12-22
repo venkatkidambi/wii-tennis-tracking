@@ -1,0 +1,9 @@
+state,metric,estimate,low95,high95
+tracking,mean_us,32.9838,32.4977,33.5874
+tracking,p95_us,37.5,37.291,42.334
+uncertain,mean_us,64.5876,62.087,67.0194
+uncertain,p95_us,96.3251,93.542,99.0
+searching,mean_us,414.2949,399.4609,424.9259
+searching,p95_us,489.7838,475.2854,501.917
+all,mean_us,39.5571,37.409,42.4413
+all,p95_us,54.375,47.4406,66.125

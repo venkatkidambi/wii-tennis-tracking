@@ -1,0 +1,3 @@
+run,speed,mode,seconds,vi_s,cpu_pct,device_gpu_pct,peak_MiB,invalid,missing_vi,missing_id,callbacks,queued,completed,handlers,confirmed,distinct
+baseline-1.0.RZzKncoU,1.0,baseline,8.008085833018413,59.93941748487455,43.194879177465054,30.9875,593.546875,0,,0,0,0,0,0,0,0
+bench-1.0.2fTtNpDp,1.0,bench,8.007006958010606,59.947493803509715,39.46625769868368,31.1625,596.890625,0,0,0,480,480,480,480,478,478

@@ -1,0 +1,2 @@
+device,arch,macos,python,torch,threads,imports_s,setup_s,ready_s,peak_rss_mib,sampled_driver_mib
+cpu,arm64,26.7.3,3.14.4,2.15.0,6,0.5415784159849863,0.09477204200811684,0.6363504579931032,2311.734375,

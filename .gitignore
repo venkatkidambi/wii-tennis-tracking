@@ -1,0 +1,35 @@
+# Local toolchain, upstream checkout, generated bundles, profiles and saved games
+/.deps/
+/build/
+/felk-dolphin/
+/User/
+.DS_Store
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.o
+*.app/
+.venv/
+
+# Keep the original data locally. Track manifests, tables and selected stills.
+/archive/**/frames/
+/archive/milestone7/clips/
+/archive/milestone3/*/gx.bin
+*.mkv
+*.mp4
+*.mov
+*.avi
+*.rgb
+*.bgra
+*.rvz
+*.iso
+*.wbfs
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.tflite
+*.npz
+*.npy

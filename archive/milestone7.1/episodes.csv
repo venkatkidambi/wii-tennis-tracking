@@ -1,0 +1,6 @@
+point,first_failure,first_pred_error,first_final_miss,first_target_in_gap,gap_pred_error,gap_half_width,gap_targets,gap_in_box_plus_2,last_attempt,first_lost,last,wrong,lost_frames
+B3,5574,,5574,5581,79.47517,22,1,0,5581,5582,5938,0,357
+B4,6676,,6676,6681,65.24782,22,3,0,6683,6684,6964,0,281
+C4,6674,16.09888,6674,6674,16.09888,11,8,0,6681,6682,6956,0,275
+D1,3468,21.89455,3468,3468,21.89455,11,8,0,3475,3476,3534,0,59
+D4,6681,0.51762,6718,6718,56.49796,11,8,0,6725,6726,6879,33,154

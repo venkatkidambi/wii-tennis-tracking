@@ -1,0 +1,3 @@
+window,seed,invalid,outside,abstain,correct,wrong,n,mean,median,p95,maximum,rms
+before_first_invalid,1,0,96,7,155,0,155,0.49035,0.44513,0.99851,1.90762,0.56981
+entire_window,1,33,96,143,204,3,207,0.73379,0.55061,2.0471,5.53995,1.04337

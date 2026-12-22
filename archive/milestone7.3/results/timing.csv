@@ -1,0 +1,8 @@
+method,group,name,updates,mean_us,p95_us,max_sampled_mib,process_peak_mib,rgb_bytes,work_bytes
+combined,all,all,11592,72.7157,111.125,2.5625,2.5625,875520,335608
+combined,state,searching,169,553.2399,926.3588,2.5625,2.5625,875520,335608
+combined,state,tracking,11051,63.9222,109.167,2.5625,2.5625,875520,335608
+combined,state,uncertain,372,115.6436,239.1835,2.5625,2.5625,875520,335608
+combined,action,dic,10909,63.5263,108.917,2.5625,2.5625,875520,335608
+combined,action,global,160,579.0422,941.2316,2.5625,2.5625,875520,335608
+combined,action,local,523,109.4956,220.3953,2.5625,2.5625,875520,335608

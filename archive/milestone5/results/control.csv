@@ -1,0 +1,7 @@
+device,rally,event,first,last,before,during,accepted,passed,after,first_after,delay_frames,delay_three_frames,passed_next_5,available_next_5
+mps,a,original,3274,3278,pass,5,5,5,135,pass,0,0,5,5
+mps,a,mask,3274,3278,pass,5,0,0,135,rejected,,,0,5
+mps,b,original,3274,3278,pass,5,5,5,135,pass,0,0,4,5
+mps,b,mask,3274,3278,pass,5,5,0,135,outlier,98,98,0,5
+mps,c,original,3274,3278,pass,5,5,5,135,pass,0,0,5,5
+mps,c,mask,3274,3278,pass,5,0,0,135,rejected,,,0,5

@@ -1,0 +1,87 @@
+diff --git a/Source/Core/Core/API/Events.h b/Source/Core/Core/API/Events.h
+index 39daf90..4b36995 100644
+--- a/Source/Core/Core/API/Events.h
++++ b/Source/Core/Core/API/Events.h
+@@ -31,6 +31,8 @@ struct FrameDrawn
+   u32 height;
+   u32 stride;
+   const u8* data;
++  int frame_number;
++  u64 ticks;
+ };
+ struct MemoryBreakpoint
+ {
+diff --git a/Source/Core/Scripting/Python/Modules/eventmodule.cpp b/Source/Core/Scripting/Python/Modules/eventmodule.cpp
+index d3d9ef2..bc96d32 100644
+--- a/Source/Core/Scripting/Python/Modules/eventmodule.cpp
++++ b/Source/Core/Scripting/Python/Modules/eventmodule.cpp
+@@ -10,6 +10,7 @@
+ 
+ #include "Common/Logging/Log.h"
+ #include "Core/API/Events.h"
++#include "Core/CoreTiming.h"
+ #include "Core/HW/ProcessorInterface.h"
+ #include "Core/Movie.h"
+ #include "Core/System.h"
+@@ -283,12 +284,27 @@ static const std::tuple<u32, u32, PyObject*> PyFrameDrawn(const API::Events::Fra
+   }
+   return std::make_tuple(evt.width, evt.height, pybytes);
+ }
++
++static const std::tuple<u32, u32, PyObject*, int, u64>
++PyFrameDrawnWithInfo(const API::Events::FrameDrawn& evt)
++{
++  return std::tuple_cat(PyFrameDrawn(evt), std::make_tuple(evt.frame_number, evt.ticks));
++}
++
++static PyObject* ViInfo(PyObject*, PyObject*)
++{
++  auto& system = Core::System::GetInstance();
++  return Py_BuildValue("(KK)", static_cast<unsigned long long>(system.GetMovie().GetCurrentFrame()),
++                       static_cast<unsigned long long>(system.GetCoreTiming().GetTicks()));
++}
++
+ // EVENT DEFINITIONS
+ // Creates a PyEvent class from the signature.
+ using PyFrameAdvanceEvent = PyEventFromMappingFunc<PyFrameAdvance>;
+ using PyMemoryBreakpointEvent = PyEventFromMappingFunc<PyMemoryBreakpoint>;
+ using PyCodeBreakpointEvent = PyEventFromMappingFunc<PyCodeBreakpoint>;
+ using PyFrameDrawnEvent = PyEventFromMappingFunc<PyFrameDrawn>;
++using PyFrameDrawnWithInfoEvent = PyEventFromMappingFunc<PyFrameDrawnWithInfo>;
+ 
+ std::optional<CoroutineScheduler> GetCoroutineScheduler(std::string aeventname)
+ {
+@@ -356,6 +372,8 @@ PyMODINIT_FUNC PyInit_event()
+       Py::MakeMethodDef<PyMemoryBreakpointEvent::AddCallback>("on_memorybreakpoint"),
+       Py::MakeMethodDef<PyCodeBreakpointEvent::AddCallback>("on_codebreakpoint"),
+       Py::MakeMethodDef<PyFrameDrawnEvent::AddCallback>("on_framedrawn"),
++      Py::MakeMethodDef<PyFrameDrawnWithInfoEvent::AddCallback>("on_framedrawn_with_info"),
++      {"vi_info", ViInfo, METH_NOARGS, "Current VI field count and CPU ticks."},
+       Py::MakeMethodDef<Reset>("_dolphin_reset"),
+ 
+       {nullptr, nullptr, 0, nullptr}  // Sentinel
+diff --git a/Source/Core/VideoCommon/FrameDumpFFMpeg.h b/Source/Core/VideoCommon/FrameDumpFFMpeg.h
+index 8431e24..2813bd1 100644
+--- a/Source/Core/VideoCommon/FrameDumpFFMpeg.h
++++ b/Source/Core/VideoCommon/FrameDumpFFMpeg.h
+@@ -70,6 +70,6 @@ inline FFMpegFrameDump::~FFMpegFrameDump() = default;
+ 
+ inline FrameState FFMpegFrameDump::FetchState(u64 ticks, int frame_number) const
+ {
+-  return {};
++  return {ticks, frame_number};
+ }
+ #endif
+diff --git a/Source/Core/VideoCommon/VideoBackendBase.cpp b/Source/Core/VideoCommon/VideoBackendBase.cpp
+index c24cb7f..639ece1 100644
+--- a/Source/Core/VideoCommon/VideoBackendBase.cpp
++++ b/Source/Core/VideoCommon/VideoBackendBase.cpp
+@@ -125,7 +125,7 @@ void VideoBackendBase::Video_OutputXFB(u32 xfb_addr, u32 fb_width, u32 fb_stride
+       {
+         FrameData frame = *maybeFrame;
+         auto evt = API::Events::FrameDrawn{(u32)frame.width, (u32)frame.height, (u32)frame.stride,
+-                                           frame.data};
++                                           frame.data, frame.state.frame_number, frame.state.ticks};
+         API::GetEventHub().EmitEvent(evt);
+       }
+     }

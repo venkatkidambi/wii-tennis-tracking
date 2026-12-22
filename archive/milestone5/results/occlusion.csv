@@ -1,0 +1,11 @@
+device,rally,event,first,last,before,during,accepted,passed,after,first_after,delay_frames,delay_three_frames,passed_next_5,available_next_5
+cpu,a,Server,3267,3269,pass,3,3,3,144,pass,0,0,5,5
+cpu,a,Out,3411,3412,rejected,2,0,0,1,rejected,,,0,1
+cpu,b,Server,3267,3269,pass,3,3,3,144,pass,0,0,5,5
+cpu,c,Server,3267,3269,pass,3,3,3,144,pass,0,0,5,5
+cpu,c,2nd Bounce,3346,3349,outlier,4,2,0,64,outlier,,,0,5
+mps,a,Server,3267,3269,pass,3,3,3,144,pass,0,0,5,5
+mps,a,Out,3411,3412,rejected,2,0,0,1,rejected,,,0,1
+mps,b,Server,3267,3269,pass,3,3,3,144,pass,0,0,5,5
+mps,c,Server,3267,3269,pass,3,3,3,144,pass,0,0,5,5
+mps,c,2nd Bounce,3346,3349,outlier,4,2,0,64,outlier,,,0,5

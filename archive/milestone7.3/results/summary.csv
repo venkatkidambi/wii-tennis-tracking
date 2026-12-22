@@ -1,0 +1,2 @@
+boots,points,images,targets,correct,success_pct,accepted,coverage_pct,abstained,wrong,wrong_dic,wrong_pred,wrong_rgb,held_outputs,mean_px,rms_px,p95_px,max_px,episodes,resolved,mean_delay,median_delay,resets,correct_resets,unscored_resets,mean_reset_delay,median_reset_delay,terminal,terminal_error
+11,44,11636,11554,11104,96.105,11136,96.382,418,32,31,1,0,0,0.59088,0.75901,1.42918,3.78108,89,65,3.0615,2,57,57,2,3.0351,2,2,2

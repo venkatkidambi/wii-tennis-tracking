@@ -1,0 +1,13 @@
+55:01:808 Core/HW/DVD/FileMonitor.cpp:86 W[FileMon]:     837 kB Stage/RPTnsScene/tns_Field_a.carc
+55:05:640 Scripting/Python/Modules/doliomodule.cpp:26 N[Scripting]: Script stdout: Scan 88 MiB, 70 candidates in 0.065s
+55:05:888 Scripting/Python/Modules/doliomodule.cpp:26 N[Scripting]: Script stdout: Toss-only matches 24
+55:06:348 Scripting/Python/Modules/doliomodule.cpp:26 N[Scripting]: Script stdout: Serve 1, swing +32, motion matches ['0x9213ac30']
+55:06:348 Scripting/Python/Modules/doliomodule.cpp:26 N[Scripting]: Script stdout: Base 0x9213ac30, pointer 0x9213aa38, side +30.00, departure +40, Z crossings [58, 128], first bounce +66, peak |dZ| 7.208
+55:08:952 Scripting/Python/Modules/doliomodule.cpp:26 N[Scripting]: Script stdout: Serve 2, swing +30, motion matches ['0x9213ac30']
+55:08:952 Scripting/Python/Modules/doliomodule.cpp:26 N[Scripting]: Script stdout: Base 0x9213ac30, pointer 0x9213aa38, side -20.00, departure +38, Z crossings [55, 133], first bounce +64, peak |dZ| 7.299
+55:08:952 Scripting/Python/Modules/doliomodule.cpp:26 N[Scripting]: Script stdout: Validated control and opposite-side serves
+55:11:430 Scripting/Python/Modules/doliomodule.cpp:26 N[Scripting]: Script stdout: Serve 3, swing +30, motion matches ['0x9213ac30']
+55:11:430 Scripting/Python/Modules/doliomodule.cpp:26 N[Scripting]: Script stdout: Base 0x9213ac30, pointer 0x9213aa38, side +30.00, departure +38, Z crossings [55], first bounce +64, peak |dZ| 7.313
+55:14:313 Scripting/Python/Modules/doliomodule.cpp:26 N[Scripting]: Script stdout: Serve 4, swing +32, motion matches ['0x9213ac30']
+55:14:313 Scripting/Python/Modules/doliomodule.cpp:26 N[Scripting]: Script stdout: Base 0x9213ac30, pointer 0x9213aa38, side -20.00, departure +40, Z crossings [57, 132], first bounce +66, peak |dZ| 7.294
+55:14:313 Scripting/Python/Modules/doliomodule.cpp:26 N[Scripting]: Script stdout: TENNIS_PASS

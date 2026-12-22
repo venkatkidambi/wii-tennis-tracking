@@ -1,0 +1,9 @@
+method,subset,n,resolved,mean_frames,median_frames,max_frames,correct_dic_resume,mean_dic_frames,median_dic_frames
+baseline,all,11,2,3,3.0,3,2,3,3.0
+baseline,resets,0,0,,,,0,,
+identity,all,12,3,3,3,3,3,3,3
+identity,resets,0,0,,,,0,,
+reacquire,all,24,19,3.3158,3,8,18,4.8889,3.5
+reacquire,resets,16,16,3.375,2.0,8,15,5.2667,4
+combined,all,25,20,3,2.5,7,19,4.5263,3
+combined,resets,16,16,3,2.0,7,15,4.9333,4

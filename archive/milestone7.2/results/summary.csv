@@ -1,0 +1,5 @@
+method,targets,correct,success_pct,accepted,coverage_pct,abstained,wrong,wrong_dic,wrong_pred,wrong_rgb,held_outputs,mean_px,rms_px,p95_px,max_px,terminal,terminal_error,episodes,resumed,resets,correct_resets,vetoes
+baseline,3664,2429,66.294,2462,67.194,1202,33,33,0,0,0,1.02245,4.14802,1.32615,55.39763,5,5,11,2,0,0,0
+identity,3664,2555,69.733,2555,69.733,1109,0,0,0,0,0,0.59313,0.69972,1.26531,2.43004,5,5,12,3,0,0,7
+reacquire,3664,3516,95.961,3550,96.889,114,34,34,0,0,0,0.86223,3.47377,1.28809,55.39763,1,1,24,19,16,16,0
+combined,3664,3551,96.916,3551,96.916,113,0,0,0,0,0,0.56327,0.67292,1.24684,2.71344,1,1,25,20,16,16,8

@@ -1,0 +1,5 @@
+arm,trials,success,starts,vis,worker_vis_s,contacts,faults
+fixed24,32,19,32,1742,126.89593,24,5
+sine12,32,18,32,1899,125.91038,21,3
+triangle12,32,18,32,1895,129.48758,21,3
+pulse12,32,10,32,2120,124.42308,14,4

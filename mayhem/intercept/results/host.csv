@@ -1,0 +1,6 @@
+stage,rows,seconds,peak_worker_mib,gpu_mean,thermal_max,pressure_max,peak_swap_delta
+grid,720,261.2993,3235.4,61.6,0,1,0.0
+timing,276,126.1482,3326.0,59.4,0,1,0.0
+points,159,199.2324,3551.4,64.1,0,1,0.0
+repeat,15,33.0449,3172.3,62.9,0,1,0.0
+reopen,46,45.0579,3326.8,61.9,0,1,0.0

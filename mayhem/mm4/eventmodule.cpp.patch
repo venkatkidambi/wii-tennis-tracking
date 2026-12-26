@@ -1,0 +1,29 @@
+--- Scripting/Python/Modules/eventmodule.cpp
++++ Scripting/Python/Modules/eventmodule.cpp
+@@ -4,6 +4,9 @@
+ 
+ #include "Scripting/Python/Modules/eventmodule.h"
+ 
++#include <chrono>
++extern "C" __attribute__((visibility("default"))) unsigned long long mm4_counters[8];
++using MM4Clock = std::chrono::steady_clock;
+ #include <deque>
+ #include <functional>
+ #include <map>
+@@ -268,6 +271,7 @@
+ }
+ static const std::tuple<u32, u32, PyObject*> PyFrameDrawn(const API::Events::FrameDrawn& evt)
+ {
++  const auto start = MM4Clock::now();
+   const u32 num_bytes = evt.width * evt.height * 3;
+   PyObject* pybytes = PyBytes_FromStringAndSize(nullptr, num_bytes);
+   char* bytebuffer = PyBytes_AsString(pybytes);
+@@ -282,6 +286,8 @@
+       dstrow[x * 3 + 2] = srcrow[x * 4 + 2];
+     }
+   }
++  mm4_counters[7] += std::chrono::duration_cast<std::chrono::nanoseconds>(
++      MM4Clock::now() - start).count();
+   return std::make_tuple(evt.width, evt.height, pybytes);
+ }
+ 

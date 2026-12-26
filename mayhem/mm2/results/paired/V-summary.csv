@@ -1,0 +1,5 @@
+mode,trials,returns,faults,front_contacts,back_contacts,starts,front_starts,back_starts,outgoing,no_contact_33vi,no_contact,no_attempt,repeated,cancelled,scored_starts,wrong_starts,frames,front,back,refs,ball_scored,ball_wrong,ball_mean_px,cpu_us,worker_vis_s
+fixed,16,7,3,0,10,14,0,0,0,4,4,2,0,0,14,0,1793,1793,1793,1793,1750,0,0.6251,254.748,180.62
+vision,16,15,0,0,15,16,0,0,0,1,1,0,0,0,16,0,2172,2172,2172,2172,2125,1,0.6167,258.721,180.98
+near_fixed,16,13,2,12,3,17,14,3,0,2,0,1,2,0,17,0,1139,1139,1139,1139,1124,0,0.5162,255.477,173.98
+proximity,16,14,1,14,1,15,14,1,0,0,0,1,0,6,15,0,1017,1016,1017,1017,1001,0,0.5021,257.446,174.6

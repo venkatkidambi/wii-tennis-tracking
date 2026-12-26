@@ -1,0 +1,8 @@
+# Comparison plan
+
+The development set contains all 14 archived receptions and all seven archived cycle5 points reaching approach five. Each challenger alters exactly one approach. Rank by point wins, fewer timeouts, valid openings on reception, then lower total duration. The frozen choices are in results/selection.json.
+
+* Use newly acquired cycle5 starts from three separate private profiles. Keep up to the first eight receptions and first five long rallies per profile. No filtering by outcome. Replay each admissible arm from the same restore. Log failures to reproduce the source point separately and report exact replays as a sensitivity check.
+* Primary reception comparison uses rx-d2x1 against cycle5. Secondary arms are ordinary diagonal, the combined controller and rx-r10 (best opening count on development). Distinguish a valid first return from winning the point.
+* Primary long-rally comparison uses late-d3x1 against cycle5. Compare elapsed fields after the same fifth visual trigger, paired score changes and timeouts. Include standard diagonal. Changes to receptions can affect whether a fifth approach exists, so do not condition the combined controller on reaching five to estimate the isolated late effect.
+* Benchmark the frozen combination rx-d2x1+late-d3x1 and cycle5 in separate clean batches with the same three identities, two matches per profile. Exclude the source acquisition batch from timed comparisons. Rate is displayed skill gain summed across the three profiles divided by three times total wall minutes. Also examine pooled finish time, match results, games and service splits. No tuning on fresh results. Use matched comparisons for attribution and treat one small live batch as descriptive.

@@ -1,0 +1,12 @@
+key,logged,truncated,replayed,original_matched,corrected_matched
+Fern-1-11,32,31,32,0,1
+Fern-1-15,30,31,30,0,1
+Moss-1-16,30,31,30,0,1
+Moss-1-4,30,31,30,0,1
+Leaf-2-1,32,31,32,0,1
+Fern-2-2,30,31,30,0,1
+Moss-2-2,30,31,30,0,1
+Fern-2-4,30,31,30,0,1
+Leaf-2-6,30,31,30,0,1
+Moss-2-6,30,31,30,0,1
+Moss-2-8,32,31,32,0,1

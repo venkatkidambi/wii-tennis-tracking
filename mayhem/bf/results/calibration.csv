@@ -1,0 +1,6 @@
+stage,amplitude,hold,shots,recognized,front,back,wins,faults,clipped,commands
+gated,32,1,32,29,29,29,14,0,0,553
+gated,38,1,32,29,29,29,14,0,0,530
+gated,38,2,32,29,29,29,14,1,0,299
+gated,38,4,32,29,33,33,14,0,0,182
+gated,48,1,32,29,29,29,14,0,141,530

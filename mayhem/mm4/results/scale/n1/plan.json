@@ -1,0 +1,1 @@
+{"n": 1, "stock": false, "audio": false, "queue": false, "plans": [{"id": 0, "boot": "T1", "arm": "near_triangle", "limit": 0, "interval": 4, "raw": 2, "audit": false}], "cpu_unit": "seconds"}

@@ -1,0 +1,1 @@
+{"n": 1, "stock": true, "audio": true, "queue": false, "plans": [{"id": 0, "boot": "T1", "arm": "near_triangle", "limit": 2, "interval": 1, "raw": 0, "audit": true}, {"id": 1, "boot": "T1", "arm": "near_triangle", "limit": 0, "interval": 1, "raw": 0, "audit": true}]}

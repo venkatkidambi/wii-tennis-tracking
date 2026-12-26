@@ -1,0 +1,9 @@
+change,n,different_verdict,different_contact,both_contact,different_flight,mean_speed_delta,both_bounce,mean_x_delta,mean_z_delta,mean_abs_x_delta,mean_abs_z_delta,positive_x,negative_x
+6 to 2 fields,48,25,24,7,7,-0.5331,6,2.2802,22.4504,5.1533,22.4504,2,4
+6 to 4 fields,48,1,1,30,0,0.0,26,0.0,0.0,0.0,0.0,0,0
+6 to 8 fields,48,0,0,31,0,0.0,27,0.0,0.0,0.0,0.0,0,0
+6 to 12 fields,48,0,0,31,0,0.0,27,0.0,0.0,0.0,0.0,0,0
+X negative to positive,138,21,70,69,69,0.0078,63,1.0241,-0.3158,5.2998,3.2889,33,30
+Y negative to positive,138,17,45,72,42,0.0327,66,-1.2509,0.0789,5.3987,3.662,17,19
+0 to 1 delay,92,10,40,46,46,-0.0254,42,0.3633,-0.5423,4.8345,3.1284,22,20
+0 to 2 delay,92,17,58,46,46,-0.0351,42,3.2087,-2.6652,10.3478,4.5046,24,18

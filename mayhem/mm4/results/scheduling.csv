@@ -1,0 +1,4 @@
+stage,workers,measured_s,round_robin_model_s,mean_restore_s,mean_first_point_s,mean_first_game_s,mean_match_s
+mixed2,2,330.1276,339.7049,0.481,2.1396,37.9537,81.7223
+mixed3,3,259.6952,281.7521,0.571,2.4091,42.0364,90.3055
+original2,2,270.0829,312.3012,0.5345,3.0189,63.5316,100.6624

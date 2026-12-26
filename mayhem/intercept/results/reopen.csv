@@ -1,0 +1,4 @@
+mode,n,returns,faults,misses,commands,animated,contact,speed,bounces,bounce_x,bounce_z
+once,23,11,2,10,131,22,13,3.8407,12,-1.4171,-84.5271
+reopen6,23,15,4,4,190,22,19,3.8634,18,3.4978,-85.9929
+reopen120,23,18,3,2,258,22,21,3.9338,20,-5.2782,-88.2638

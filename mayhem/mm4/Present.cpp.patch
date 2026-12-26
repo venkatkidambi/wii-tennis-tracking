@@ -1,0 +1,46 @@
+--- VideoCommon/Present.cpp
++++ VideoCommon/Present.cpp
+@@ -1,6 +1,10 @@
+ // Copyright 2023 Dolphin Emulator Project
+ // SPDX-License-Identifier: GPL-2.0-or-later
+ 
++#include <chrono>
++extern "C" __attribute__((visibility("default"))) unsigned long long mm4_counters[8];
++using MM4Clock = std::chrono::steady_clock;
++unsigned long long mm4_counters[8] = {1};
+ #include "VideoCommon/Present.h"
+ 
+ #include "Common/ChunkFile.h"
+@@ -198,7 +202,10 @@
+ 
+   if (!is_duplicate || !g_ActiveConfig.bSkipPresentingDuplicateXFBs)
+   {
++    const auto start = MM4Clock::now();
+     Present();
++    mm4_counters[3] += std::chrono::duration_cast<std::chrono::nanoseconds>(
++        MM4Clock::now() - start).count();
+     ProcessFrameDumping(ticks);
+ 
+     AfterPresentEvent::Trigger(present_info);
+@@ -849,7 +856,9 @@
+   UpdateDrawRectangle();
+ 
+   g_gfx->BeginUtilityDrawing();
+-  const bool backbuffer_bound = g_gfx->BindBackbuffer({{0.0f, 0.0f, 0.0f, 1.0f}});
++  // Throttle only the window. Preserve XFB, dump, UI and emulated frame events.
++  const bool show = mm4_counters[2]++ % mm4_counters[0] == 0;
++  const bool backbuffer_bound = show && g_gfx->BindBackbuffer({{0.0f, 0.0f, 0.0f, 1.0f}});
+ 
+   // Render the XFB to the screen.
+   if (backbuffer_bound && m_xfb_entry)
+@@ -870,7 +879,9 @@
+   }
+ 
+   // Present to the window system.
+-  {
++  if (show)
++  {
++    ++mm4_counters[4];
+     std::lock_guard<std::mutex> guard(m_swap_mutex);
+     g_gfx->PresentBackbuffer();
+   }

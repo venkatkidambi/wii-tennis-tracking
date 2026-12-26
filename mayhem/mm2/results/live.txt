@@ -1,0 +1,194 @@
+SERVE scripted toss at VI 3300
+TRACK F3256  ball abstain  front seed  back seed
+TRACK F3314  ball measured  front both  back both
+BURST front F3412  4.37 heads  closing 91 px/s  ball (286,98)  0.29 ms
+TRACK F3434  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+BURST front F3522  4.08 heads  closing 83 px/s  ball (294,65)  0.29 ms
+TRACK F3554  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+POINT 1 | returns 2/2  misses 0 incl 0 faults | bursts 2  outgoing 0  aborts 1
+VISION 350 frames  pair 99.4%  ball 95.1% | CPU 0.329 ms  max 0.79  age 17.48 ms  59.88 VI/s
+AUDIT projected ball 304/314  MAE 0.354 px  >5px 0  unscored 0
+TRACK F3773  ball abstain  front seed  back seed
+SERVE scripted toss at VI 3999
+TRACK F3955  ball abstain  front seed  back seed
+TRACK F4034  ball measured  front both  back both
+BURST front F4145  4.47 heads  closing 220 px/s  ball (353,105)  0.38 ms
+TRACK F4154  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+POINT 2 | returns 3/3  misses 0 incl 0 faults | bursts 3  outgoing 0  aborts 2
+VISION 841 frames  pair 96.0%  ball 71.7% | CPU 0.421 ms  max 1.61  age 17.56 ms  59.94 VI/s
+AUDIT projected ball 545/559  MAE 0.381 px  >5px 0  unscored 0
+TRACK F4401  ball abstain  front seed  back seed
+SERVE scripted toss at VI 4629
+TRACK F4585  ball abstain  front seed  back seed
+TRACK F4634  ball measured  front both  back both
+BURST front F4744  4.46 heads  closing 100 px/s  ball (288,97)  0.27 ms
+TRACK F4754  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+BURST front F4874  4.49 heads  closing 160 px/s  ball (297,72)  0.38 ms
+RESULT live_landing   1 bursts on incoming ball
+TRACK F4994  ball measured  front both  back both
+BURST front F4995  4.34 heads  closing 118 px/s  ball (309,70)  0.33 ms
+RESULT live_landing   1 bursts on incoming ball
+BURST front F5100  4.26 heads  closing 101 px/s  ball (385,65)  0.34 ms
+TRACK F5114  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+BURST front F5217  3.84 heads  closing 126 px/s  ball (345,72)  0.26 ms
+TRACK F5234  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+BURST front F5318  4.25 heads  closing 77 px/s  ball (366,66)  0.38 ms
+TRACK F5354  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+POINT 3 | returns 9/9  misses 0 incl 0 faults | bursts 9  outgoing 0  aborts 4
+VISION 1862 frames  pair 96.6%  ball 74.7% | CPU 0.408 ms  max 1.61  age 17.54 ms  59.94 VI/s
+AUDIT projected ball 1304/1334  MAE 0.357 px  >5px 0  unscored 0
+TRACK F5563  ball abstain  front seed  back seed
+SERVE scripted toss at VI 5789
+TRACK F5745  ball abstain  front seed  back seed
+TRACK F5834  ball measured  front both  back both
+BURST front F5931  4.48 heads  closing 224 px/s  ball (345,99)  0.37 ms
+TRACK F5954  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+TRACK F6074  ball measured  front both  back both
+BURST front F6084  4.42 heads  closing 275 px/s  ball (371,91)  0.29 ms
+RESULT live_landing   1 bursts on incoming ball
+TRACK F6194  ball measured  front both  back both
+BURST front F6225  4.38 heads  closing 239 px/s  ball (294,83)  0.37 ms
+BURST front F6274  3.41 heads  closing 83 px/s  ball (333,87)  0.37 ms
+RESULT live_landing   1 bursts on incoming ball
+TRACK F6314  ball measured  front both  back both
+BURST front F6379  4.40 heads  closing 255 px/s  ball (341,89)  0.35 ms
+RESULT live_landing   1 bursts on incoming ball
+TRACK F6434  ball measured  front both  back both
+BURST front F6533  3.93 heads  closing 209 px/s  ball (362,107)  0.26 ms
+TRACK F6554  ball measured  front head  back both
+RESULT live_landing   1 bursts on incoming ball
+TRACK F6674  ball measured  front both  back both
+BURST front F6677  4.47 heads  closing 222 px/s  ball (304,84)  0.34 ms
+BURST front F6726  3.07 heads  closing 83 px/s  ball (328,95)  0.32 ms
+RESULT live_landing   1 bursts on incoming ball
+TRACK F6794  ball measured  front both  back both
+BURST front F6822  4.48 heads  closing 228 px/s  ball (350,82)  0.33 ms
+RESULT live_landing   1 bursts on incoming ball
+TRACK F6914  ball measured  front both  back both
+BURST front F6969  4.43 heads  closing 240 px/s  ball (342,86)  0.75 ms
+RESULT live_landing   1 bursts on incoming ball
+TRACK F7034  ball measured  front both  back both
+BURST front F7112  4.36 heads  closing 197 px/s  ball (283,81)  0.35 ms
+TRACK F7154  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+BURST front F7270  4.42 heads  closing 246 px/s  ball (341,91)  0.38 ms
+TRACK F7274  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+TRACK F7394  ball measured  front both  back both
+BURST front F7429  4.47 heads  closing 284 px/s  ball (298,91)  0.28 ms
+RESULT live_landing   1 bursts on incoming ball
+TRACK F7514  ball measured  front both  back both
+BURST front F7578  4.34 heads  closing 268 px/s  ball (310,91)  0.40 ms
+RESULT live_landing   1 bursts on incoming ball
+TRACK F7634  ball measured  front both  back both
+BURST front F7726  4.07 heads  closing 282 px/s  ball (294,94)  0.44 ms
+TRACK F7754  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+BURST front F7873  4.40 heads  closing 252 px/s  ball (315,86)  0.39 ms
+TRACK F7874  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+TRACK F7994  ball measured  front both  back both
+BURST front F8030  4.45 heads  closing 224 px/s  ball (320,84)  0.31 ms
+RESULT live_landing   1 bursts on incoming ball
+TRACK F8114  ball measured  front both  back both
+BURST front F8176  4.45 heads  closing 249 px/s  ball (276,83)  0.44 ms
+RESULT live_landing   1 bursts on incoming ball
+TRACK F8234  ball measured  front both  back both
+BURST front F8323  4.33 heads  closing 251 px/s  ball (281,86)  0.40 ms
+TRACK F8354  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+BURST front F8463  4.48 heads  closing 210 px/s  ball (315,78)  0.35 ms
+TRACK F8474  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+TRACK F8594  ball measured  front both  back both
+BURST front F8613  3.86 heads  closing 265 px/s  ball (316,98)  0.25 ms
+RESULT live_landing   1 bursts on incoming ball
+TRACK F8714  ball measured  front both  back both
+BURST front F8751  4.35 heads  closing 226 px/s  ball (299,85)  0.39 ms
+RESULT opponent_reply   1 bursts on incoming ball
+BURST front F8788  3.33 heads  closing 109 px/s  ball (343,92)  0.37 ms
+TRACK F8834  ball measured  front both  back both
+RESULT fault   1 bursts on incoming ball
+POINT 4 | returns 29/30  misses 1 incl 1 faults | bursts 32  outgoing 2  aborts 13
+VISION 5167 frames  pair 98.1%  ball 86.3% | CPU 0.383 ms  max 4.63  age 17.51 ms  59.94 VI/s
+AUDIT projected ball 4339/4393  MAE 0.302 px  >5px 0  unscored 0
+TRACK F9003  ball abstain  front seed  back seed
+SERVE scripted toss at VI 9234
+TRACK F9190  ball abstain  front seed  back seed
+TRACK F9314  ball measured  front both  back both
+BURST front F9354  4.43 heads  closing 87 px/s  ball (266,96)  0.39 ms
+RESULT live_landing   1 bursts on incoming ball
+TRACK F9434  ball measured  front both  back both
+BURST front F9455  4.47 heads  closing 75 px/s  ball (297,62)  0.43 ms
+RESULT live_landing   1 bursts on incoming ball
+POINT 5 | returns 31/32  misses 1 incl 1 faults | bursts 34  outgoing 2  aborts 14
+VISION 5725 frames  pair 97.9%  ball 83.6% | CPU 0.396 ms  max 4.63  age 17.52 ms  59.94 VI/s
+AUDIT projected ball 4636/4705  MAE 0.309 px  >5px 0  unscored 0
+TRACK F10063  ball abstain  front seed  back seed
+TRACK F10274  ball abstain  front both  back both
+BURST back F10305  3.08 heads  closing 171 px/s  ball (311,244)  0.28 ms
+RESULT live_landing   1 bursts on incoming ball
+TRACK F10394  ball measured  front both  back both
+POINT 6 | returns 32/33  misses 1 incl 1 faults | bursts 35  outgoing 2  aborts 15
+VISION 6082 frames  pair 97.9%  ball 80.4% | CPU 0.406 ms  max 4.63  age 17.53 ms  59.94 VI/s
+AUDIT projected ball 4737/4889  MAE 0.319 px  >5px 0  unscored 0
+TRACK F10580  ball abstain  front seed  back seed
+TRACK F10754  ball abstain  front both  back both
+BURST back F10808  2.52 heads  closing 219 px/s  ball (306,265)  0.32 ms
+TRACK F10874  ball abstain  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+BURST front F10950  3.11 heads  closing 191 px/s  ball (390,87)  0.34 ms
+TRACK F10994  ball abstain  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+BURST back F11102  3.13 heads  closing 76 px/s  ball (302,226)  0.36 ms
+TRACK F11114  ball measured  front both  back both
+BURST front F11184  3.94 heads  closing 74 px/s  ball (437,86)  0.42 ms
+RESULT live_landing   1 bursts on incoming ball
+TRACK F11234  ball abstain  front both  back both
+RESULT miss   0 bursts on incoming ball
+POINT 7 | returns 35/37  misses 2 incl 1 faults | bursts 39  outgoing 3  aborts 19
+VISION 6844 frames  pair 97.8%  ball 76.7% | CPU 0.413 ms  max 4.63  age 17.54 ms  59.94 VI/s
+AUDIT projected ball 5102/5477  MAE 0.350 px  >5px 0  unscored 0
+TRACK F11488  ball abstain  front seed  back seed
+BURST back F11702  3.19 heads  closing 138 px/s  ball (309,242)  0.38 ms
+TRACK F11714  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+POINT 8 | returns 36/38  misses 2 incl 1 faults | bursts 40  outgoing 3  aborts 20
+VISION 7201 frames  pair 97.5%  ball 74.2% | CPU 0.420 ms  max 4.63  age 17.55 ms  59.94 VI/s
+AUDIT projected ball 5195/5660  MAE 0.352 px  >5px 0  unscored 0
+TRACK F11982  ball abstain  front seed  back seed
+BURST back F12192  3.34 heads  closing 95 px/s  ball (330,235)  0.37 ms
+TRACK F12194  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+TRACK F12314  ball measured  front both  back both
+BURST front F12316  4.27 heads  closing 75 px/s  ball (413,71)  0.31 ms
+BURST back F12354  3.37 heads  closing 465 px/s  ball (366,222)  0.35 ms
+TRACK F12434  ball measured  front both  back both
+RESULT live_landing   2 bursts on incoming ball
+BURST front F12512  3.13 heads  closing 199 px/s  ball (397,88)  0.33 ms
+TRACK F12554  ball measured  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+POINT 9 | returns 39/41  misses 2 incl 1 faults | bursts 44  outgoing 3  aborts 24
+VISION 7843 frames  pair 97.4%  ball 72.5% | CPU 0.424 ms  max 4.63  age 17.55 ms  59.94 VI/s
+AUDIT projected ball 5534/6128  MAE 0.374 px  >5px 0  unscored 0
+TRACK F12765  ball abstain  front seed  back seed
+TRACK F12914  ball abstain  front both  back both
+BURST back F12978  3.25 heads  closing 123 px/s  ball (306,239)  0.66 ms
+TRACK F13034  ball continued  front both  back both
+RESULT live_landing   1 bursts on incoming ball
+TRACK F13154  ball measured  front both  back both
+BURST back F13155  2.74 heads  closing 124 px/s  ball (283,239)  0.40 ms
+RESULT live_landing   1 bursts on incoming ball
+TRACK F13274  ball abstain  front both  back both
+POINT 10 | returns 41/43  misses 2 incl 1 faults | bursts 46  outgoing 3  aborts 26
+VISION 8383 frames  pair 97.2%  ball 70.3% | CPU 0.430 ms  max 4.63  age 17.56 ms  59.94 VI/s
+AUDIT projected ball 5744/6494  MAE 0.374 px  >5px 0  unscored 0
+COMPLETE 10022 VIs  9774 checked polls

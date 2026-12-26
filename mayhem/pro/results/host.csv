@@ -1,0 +1,2 @@
+elapsed_s,clock_s_approx,launches,peak_mib,thermal_max,pressure_max,swap_delta_mib,peak_gpu_pct
+1994.075,2035.4,2,2580,0,1,-16.0,94

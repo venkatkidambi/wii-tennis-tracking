@@ -1,0 +1,1 @@
+{"n": 1, "stock": false, "audio": false, "queue": false, "plans": [{"key": "T4L", "boot": "T4", "side": "L", "arms": ["chord_half", "rapid", "wasd", "diagonal"]}], "cpu_unit": "seconds", "stagger": 0}

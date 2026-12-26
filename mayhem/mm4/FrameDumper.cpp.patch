@@ -1,0 +1,44 @@
+--- VideoCommon/FrameDumper.cpp
++++ VideoCommon/FrameDumper.cpp
+@@ -1,6 +1,9 @@
+ // Copyright 2023 Dolphin Emulator Project
+ // SPDX-License-Identifier: GPL-2.0-or-later
+ 
++#include <chrono>
++extern "C" __attribute__((visibility("default"))) unsigned long long mm4_counters[8];
++using MM4Clock = std::chrono::steady_clock;
+ #include "VideoCommon/FrameDumper.h"
+ 
+ #include "Common/Assert.h"
+@@ -72,6 +75,8 @@
+ 
+   m_frame_dump_readback_texture->CopyFromTexture(src_texture, copy_rect, 0, 0,
+                                                  m_frame_dump_readback_texture->GetRect());
++  if (mm4_counters[1] == 2)
++    g_gfx->Flush();  // Submit the blit before AfterFrame, with the same fence at consumption.
+   m_last_frame_state = m_ffmpeg_dump.FetchState(ticks, frame_number);
+   m_last_frame_duplicate = false;
+   m_frame_dump_needs_flush = true;
+@@ -141,7 +146,11 @@
+ 
+   // Queue encoding of the last frame dumped.
+   auto& output = m_frame_dump_output_texture;
++  const auto start = MM4Clock::now();
+   output->Flush();
++  mm4_counters[5] += std::chrono::duration_cast<std::chrono::nanoseconds>(
++      MM4Clock::now() - start).count();
++  ++mm4_counters[6];
+   if (output->Map())
+   {
+     DumpFrameData(reinterpret_cast<u8*>(output->GetMappedPointer()), output->GetConfig().width,
+@@ -185,6 +194,10 @@
+ void FrameDumper::DumpFrameData(const u8* data, int w, int h, int stride)
+ {
+   m_frame_dump_data = FrameData{data, w, h, stride, m_last_frame_state};
++  // MM-4 uses Metal's permanently mapped staging buffers. No encoder job is
++  // necessary for a synchronous script-only consumer.
++  if (mm4_counters[1] && !m_screenshot_request.IsSet() && !Config::Get(Config::MAIN_MOVIE_DUMP_FRAMES))
++    return;
+ 
+   if (!m_frame_dump_thread_running.IsSet())
+   {

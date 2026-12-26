@@ -1,0 +1,4 @@
+first,last,profile,matches,wins,win_rate,games,games_won,game_rate,points,points_won,point_rate,skill,peak,opponent_mean,opponent_min,opponent_max,incoming,returns,all_return_rate,opponent_errors,legal,return_rate,faults,misses,front_contacts,back_contacts,commands,adc,positive,negative,up,left,down,right,front_commands,back_commands,front_onsets,back_onsets,front_after_cmd,back_after_cmd,serves,fast,vision,both,ball,frames,play_seconds
+1,1,Fern,1,1,1.0,3,2,0.66667,22,12,0.54545,92,92,56,49,63,81,65,0.80247,6,75,0.86667,7,3,38,34,779,779,380,399,0,0,0,0,722,57,95,95,79,79,16,16,16566,15992,11475,20624,89.76752
+1,1,Leaf,1,1,1.0,2,2,1,8,8,1,118,118,56,49,63,63,62,0.98413,1,62,1.0,0,0,53,9,688,688,350,338,0,0,0,0,605,83,67,68,63,64,4,4,10841,10644,8921,12564,56.74179
+1,1,Moss,1,1,1.0,3,2,0.66667,17,10,0.58824,110,110,56,49,63,29,22,0.75862,0,29,0.75862,7,0,19,10,363,363,180,183,0,0,0,0,267,96,42,41,31,30,11,11,8346,7934,4351,11710,53.06375

@@ -1,0 +1,5 @@
+stage,workers,trials,elapsed_s,peak_mib,thermal_max,pressure_max,swap_delta_mib
+screen,3,216,76.1033,4704,0,1,0.0
+serve,2,104,53.0678,2534,0,1,0.0
+dev,3,324,395.4645,4962,0,1,0.0
+check,3,104,105.1333,4995,0,1,0.0

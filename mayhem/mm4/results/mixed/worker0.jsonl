@@ -1,0 +1,3 @@
+{"kind":"boot","time":202625.504266916,"pid":96172}
+{"kind":"reset","time":202639.201601458,"job":{"id":0,"boot":"T4","arm":"near_pulse","limit":0,"interval":4,"raw":2,"audit":true}}
+{"kind":"active","time":202640.1814845,"id":0}

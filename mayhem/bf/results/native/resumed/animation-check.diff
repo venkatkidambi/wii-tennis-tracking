@@ -1,0 +1,36 @@
+--- a/mayhem/bf/native_guest.py
++++ b/mayhem/bf/native_guest.py
+@@ -145,8 +145,16 @@
+         if first_gate is not None and len(trace)<12:
+             trace.append([index,*adc])
+         for j,addr in enumerate(near):
+-            now = animation(addr)&1
+-            if now and not prev[j]:
++            try:
++                now = animation(addr)&1
++            except RuntimeError as error:
++                if str(error)!="unrecognized animation slot":
++                    raise
++                # Optional observer only. A missing sample cannot prove an onset.
++                counts["missing_animation"+str(j)] += 1
++                prev[j] = None
++                continue
++            if now and prev[j]==0:
+                 counts["animation"+str(j)] += 1
+                 if opening is None:
+                     events[j].append(vi-origin)
+--- a/mayhem/bf/native_run.py
++++ b/mayhem/bf/native_run.py
+@@ -12,8 +12,10 @@
+     old = (folder/"frozen.sha256").read_bytes()
+     current = Path(__file__).with_name("native.sha256").read_bytes()
+     if old!=current:
+-        # The first 110 finished trials predate the earlier score observer.
+-        assert sha256(old).hexdigest()=="39157ad0660194f79a2645f72e52bac6dca79c33c280b8eb2902a0e0a8c3363b"
++        # Only the score and animation observers changed between stages.
++        assert sha256(old).hexdigest() in {
++            "39157ad0660194f79a2645f72e52bac6dca79c33c280b8eb2902a0e0a8c3363b",
++            "f97dfdd9e5f9194b83f6e20ec09c88d42b232f9e0d164654c28515151645266a"}
+         for line in set(old.splitlines()) ^ set(current.splitlines()):
+             assert line.split()[-1] in (b"mayhem/bf/native_guest.py",b"mayhem/bf/native_run.py")
+ 

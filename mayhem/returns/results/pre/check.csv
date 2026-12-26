@@ -1,0 +1,16 @@
+source,group,arm,n,wins,gained,lost,timeouts,opening,fields,median_s,p95_s,faults
+all,late,cycle5,10,6,0,0,0,,4409,4.4,27.98,3
+all,late,d0x1,10,9,3,0,0,,4263,4.59,22.92,0
+all,late,late-d3x1,10,6,2,2,0,,8491,8.12,60.68,4
+exact,late,cycle5,10,6,0,0,0,,4409,4.4,27.98,3
+exact,late,d0x1,10,9,3,0,0,,4263,4.59,22.92,0
+exact,late,late-d3x1,10,6,2,2,0,,8491,8.12,60.68,4
+Fern,late,cycle5,4,3,0,0,0,,2682,6.56,27.98,1
+Fern,late,d0x1,4,3,0,0,0,,2215,5.18,22.92,0
+Fern,late,late-d3x1,4,3,1,1,0,,6552,23.82,60.68,1
+Leaf,late,cycle5,3,2,0,0,0,,1215,8.98,9.91,1
+Leaf,late,d0x1,3,3,1,0,0,,1057,5.04,11.43,0
+Leaf,late,late-d3x1,3,1,0,1,0,,1330,9.81,9.98,2
+Moss,late,cycle5,3,1,0,0,0,,512,2.0,4.89,1
+Moss,late,d0x1,3,3,2,0,0,,991,2.82,12.43,0
+Moss,late,late-d3x1,3,2,1,0,0,,609,2.07,6.44,1

@@ -1,0 +1,3 @@
+profile,matches,wins,win_rate,games,games_won,game_rate,points,points_won,point_rate,skill,peak,opponent_mean,opponent_min,opponent_max,incoming,returns,all_return_rate,opponent_errors,legal,return_rate,faults,misses,front_contacts,back_contacts,commands,adc,positive,negative,up,left,down,right,front_commands,back_commands,front_onsets,back_onsets,front_after_cmd,back_after_cmd,serves,fast,vision,both,ball,frames,play_seconds
+Test,1,1,1.0,2,2,1,10,8,0.8,103,103,56,49,63,91,89,0.97802,0,91,0.97802,1,1,82,8,1024,1024,554,470,0,0,0,0,901,123,97,95,92,90,5,,15444,15134,13023,17446,72.2292
+All,1,1,1.0,2,2,1,10,8,0.8,,103,56,49,63,91,89,0.97802,0,91,0.97802,1,1,82,8,1024,1024,554,470,0,0,0,0,901,123,97,95,92,90,5,,15444,15134,13023,17446,72.2292

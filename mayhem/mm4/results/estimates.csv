@@ -1,0 +1,7 @@
+unit,seconds,per_candidate,population,generations,total_hours
+checkpoint (4 per reset group),0.8454,32,32,50,12.0236
+point in full matches,2.1061,1,32,50,0.936
+game in full matches,12.3355,1,32,50,5.4825
+match in full matches,32.3807,1,32,50,14.3914
+first_point from toss,0.803,1,32,50,0.3569
+first_game from toss,14.0121,1,32,50,6.2276

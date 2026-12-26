@@ -1,0 +1,5 @@
+arm,trials,success,starts,vis,worker_vis_s,points_won,points,games_won,games,disagreement
+fixed,4,0,222,24093,125.45145,5,38,0,8,0
+sine,4,1,448,43860,116.62874,25,63,3,10,0
+triangle,4,2,537,49451,117.83788,29,66,5,11,0
+pulse,4,4,457,45477,121.04788,36,65,8,12,0

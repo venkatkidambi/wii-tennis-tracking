@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="610" viewBox="0 0 1080 610">
+<title>Wii Sports Tennis skill at each saved result</title>
+<rect width="1080" height="610" fill="#fbfcfd"/>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<text x="45" y="47" fill="#28384b" font-size="28" font-weight="700" text-anchor="start">Wii Sports Tennis</text>
+<text x="45" y="77" fill="#28384b" font-size="17" font-weight="400" text-anchor="start">cycle5   /   Skill and time at last save</text>
+<text x="48" y="110" fill="#28384b" font-size="13" font-weight="400" text-anchor="start">Skill</text>
+<text x="81" y="516.0" fill="#28384b" font-size="14" font-weight="400" text-anchor="end">0</text>
+<path d="M93 511.0h924" stroke="#d9e1ea" stroke-dasharray="5 3"/>
+<text x="81" y="451.83" fill="#28384b" font-size="14" font-weight="400" text-anchor="end">200</text>
+<path d="M93 446.83h924" stroke="#d9e1ea" stroke-dasharray="5 3"/>
+<text x="81" y="387.67" fill="#28384b" font-size="14" font-weight="400" text-anchor="end">400</text>
+<path d="M93 382.67h924" stroke="#d9e1ea" stroke-dasharray="5 3"/>
+<text x="81" y="323.5" fill="#28384b" font-size="14" font-weight="400" text-anchor="end">600</text>
+<path d="M93 318.5h924" stroke="#d9e1ea" stroke-dasharray="5 3"/>
+<text x="81" y="259.33000000000004" fill="#28384b" font-size="14" font-weight="400" text-anchor="end">800</text>
+<path d="M93 254.33h924" stroke="#d9e1ea" stroke-dasharray="5 3"/>
+<text x="81" y="195.17" fill="#28384b" font-size="14" font-weight="400" text-anchor="end">1,000</text>
+<path d="M93 190.17h924" stroke="#566577" stroke-dasharray="5 3"/>
+<text x="81" y="131.0" fill="#28384b" font-size="14" font-weight="400" text-anchor="end">1,200</text>
+<path d="M93 126.0h924" stroke="#d9e1ea" stroke-dasharray="5 3"/>
+<text x="1027" y="194.17" fill="#28384b" font-size="14" font-weight="600" text-anchor="start">Pro</text>
+<text x="93.0" y="536" fill="#28384b" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="195.67" y="536" fill="#28384b" font-size="14" font-weight="400" text-anchor="middle">4</text>
+<text x="298.33" y="536" fill="#28384b" font-size="14" font-weight="400" text-anchor="middle">8</text>
+<text x="401.0" y="536" fill="#28384b" font-size="14" font-weight="400" text-anchor="middle">12</text>
+<text x="503.67" y="536" fill="#28384b" font-size="14" font-weight="400" text-anchor="middle">16</text>
+<text x="606.33" y="536" fill="#28384b" font-size="14" font-weight="400" text-anchor="middle">20</text>
+<text x="709.0" y="536" fill="#28384b" font-size="14" font-weight="400" text-anchor="middle">24</text>
+<text x="811.67" y="536" fill="#28384b" font-size="14" font-weight="400" text-anchor="middle">28</text>
+<text x="914.33" y="536" fill="#28384b" font-size="14" font-weight="400" text-anchor="middle">32</text>
+<text x="1017.0" y="536" fill="#28384b" font-size="14" font-weight="400" text-anchor="middle">36</text>
+<text x="555" y="577" fill="#28384b" font-size="16" font-weight="400" text-anchor="middle">Minutes of benchmark time, including menus and saves, excluding downtime</text>
+<path d="M93.0 511.0 H128.68 V482.77 H153.17 V453.89 H182.97 V418.6 H216.69 V409.62 H240.75 V406.09 H271.9 V394.54 H307.78 V379.46 H332.89 V357.0 H372.12 V347.7 H410.41 V332.94 H456.12 V316.25 H499.02 V304.7 H527.68 V291.87 H555.17 V279.04 H582.55 V254.33 H615.93 V237.01 H661.04 V227.06 H683.48 V226.74 H706.38 V231.23 H741.47 V216.8 H771.43 V204.28 H813.33 V203.96 H851.92 V209.1 H884.62 V210.7 H933.99 V212.3" fill="none" stroke="#087866" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="933.99" cy="212.3" r="5" fill="#087866" stroke="white"/>
+<text x="480" y="47" fill="#087866" font-size="18" font-weight="700" text-anchor="start">Fern</text>
+<text x="480" y="76" fill="#087866" font-size="16" font-weight="400" text-anchor="start">931   ·   32m 45s</text>
+<path d="M93.0 511.0 H124.01 V485.65 H143.3 V483.09 H158.34 V452.93 H186.51 V420.2 H212.18 V397.1 H238.39 V377.21 H286.38 V362.77 H323.53 V345.13 H369.37 V333.26 H387.35 V339.03 H414.01 V322.99 H438.61 V305.99 H466.54 V288.34 H500.68 V279.04 H522.6 V285.45 H568.04 V272.94 H597.3 V272.62 H652.82 V273.26 H681.0 V266.85 H709.0 V258.5 H732.42 V248.88 H751.79 V262.68 H786.79 V259.15 H838.76 V255.3 H877.44 V254.33 H904.75 V262.03 H932.66 V256.9" fill="none" stroke="#b3411e" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="932.66" cy="256.9" r="5" fill="#b3411e" stroke="white"/>
+<text x="671" y="47" fill="#b3411e" font-size="18" font-weight="700" text-anchor="start">Leaf</text>
+<text x="671" y="76" fill="#b3411e" font-size="16" font-weight="400" text-anchor="start">792   ·   32m 42s</text>
+<path d="M93.0 511.0 H137.28 V482.12 H156.85 V446.83 H177.44 V414.75 H196.56 V417.64 H224.07 V403.2 H257.27 V375.61 H291.99 V356.36 H314.16 V339.35 H342.74 V340.96 H375.58 V326.52 H429.71 V311.76 H466.15 V310.16 H492.15 V287.38 H517.55 V292.83 H535.52 V301.5 H563.32 V290.59 H610.53 V279.36 H662.07 V276.47 H691.7 V272.94 H749.2 V277.43 H778.42 V272.94 H795.06 V286.42 H827.22 V276.47 H851.65 V268.45 H882.57 V277.11 H914.74 V270.05 H939.97 V263.0" fill="none" stroke="#594ac6" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="939.97" cy="263.0" r="5" fill="#594ac6" stroke="white"/>
+<text x="862" y="47" fill="#594ac6" font-size="18" font-weight="700" text-anchor="start">Moss</text>
+<text x="862" y="76" fill="#594ac6" font-size="16" font-weight="400" text-anchor="start">773   ·   32m 59s</text>
+</g></svg>

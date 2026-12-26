@@ -1,0 +1,4 @@
+arm,profile,skill_total,wall_s,gain_per_min_per_mii,match_w,matches,two_zero,perfect,game_w,games,love_games,point_w,points,serve_w,served,fast,tosses,unreturned,receive_w,received,first_return,returns,incoming,faults,misses,opponent_errors,median_s,p95_s,direct,native,animations,active_s,fields,late_n,late_w,late_s,long_max_s,pooled_finish_rate,active_rate,active_vi_s,thermal,pressure,peak_mib,swap_delta
+cycle5,all,592,147.366,80.344,6,6,1,0,12,17,2,60,100,48,65,65,65,12,12,35,16,143,198,24,16,15,2.45,16.92,0,2209,536,334.577,69822,11,8,98.36,46.43,90.3,106.16,208.69,0,1,2318,0.0
+rx-d2x1+late-d3x1,all,506,149.343,67.764,5,6,1,0,10,16,1,55,99,44,67,67,67,15,11,32,15,142,198,28,16,12,2.44,16.32,0,2348,533,329.798,69954,9,3,108.91,53.9,77.98,92.06,212.11,0,1,2313,0.0
+d0x1,all,569,159.368,71.407,6,6,4,0,12,14,3,61,93,39,54,54,54,10,22,39,27,208,251,16,16,11,2.84,26.83,0,2748,632,349.151,72925,10,6,223.81,80.98,83.48,97.78,208.86,0,1,2328,0.0

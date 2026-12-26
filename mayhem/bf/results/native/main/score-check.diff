@@ -1,0 +1,74 @@
+--- a/mayhem/bf/native_guest.py
++++ b/mayhem/bf/native_guest.py
+@@ -95,6 +95,11 @@
+     vi = event.vi_info()[0]
+     assert phase()==9 and vi==g.tracker.vi+1
+     before = score()
++    if "state" not in job and "boot" not in job and before!=g.opening_score:
++        # A terminal bounce can be adjudicated before the phase transition.
++        start["pre_scored"] = before
++        print("Early score",job["key"],g.opening_score,before,flush=True)
++        before = g.opening_score
+     origin = vi
+     ctrl = policy(arm)
+     counts = Counter()
+@@ -164,6 +169,8 @@
+         opponent = incoming
+     assert phase() in (9,10) and tile.is_tiled()==1
+     won,after = winner(before) if phase()==10 else (None,None)
++    if "pre_scored" in start:
++        assert after==start["pre_scored"] and first_gate is None
+     if won and judge is None and counts["miss"]:
+         counts["miss"] -= 1
+         counts["opponent_error"] += 1
+@@ -181,8 +188,17 @@
+             g.prefix.clear()
+             if "boot" not in job:
+                 await (join.from_previous if "previous" in job else join.prepare)(g,job)
++            # RL-3 rebuilds the original serve before the first incoming
++            # restore. Observe its opening score once per checkpoint.
++            g.opening_score = None
++            def opening(frame,issued,obs):
++                if g.preparing and g.opening_score is None and phase()==9:
++                    g.opening_score = score()
++            if "state" not in job and "boot" not in job:
++                g.audit = opening
+             for arm in job["arms"]:
+                 row = await point(env,job,arm)
++                g.audit = None
+                 print(json.dumps(row,separators=(",",":"),allow_nan=False),file=f)
+                 print("Native",job["key"],arm,row["vis"],row["result"],row["won"],flush=True)
+ 
+--- a/mayhem/bf/native_run.py
++++ b/mayhem/bf/native_run.py
+@@ -1,10 +1,21 @@
+ """Run complete matched points on a single guarded, visible MM-4 worker."""
+ import argparse
++from hashlib import sha256
+ import json
+ from pathlib import Path
+ import subprocess
+ 
+ from mayhem.bf.native_motion import ARMS
++
++
++def check_manifest(folder):
++    old = (folder/"frozen.sha256").read_bytes()
++    current = Path(__file__).with_name("native.sha256").read_bytes()
++    if old!=current:
++        # The first 110 finished trials predate the earlier score observer.
++        assert sha256(old).hexdigest()=="39157ad0660194f79a2645f72e52bac6dca79c33c280b8eb2902a0e0a8c3363b"
++        for line in set(old.splitlines()) ^ set(current.splitlines()):
++            assert line.split()[-1] in (b"mayhem/bf/native_guest.py",b"mayhem/bf/native_run.py")
+ 
+ 
+ def plan():
+@@ -39,7 +50,7 @@
+     if args.probe:
+         cases = {k:cases[k] for k in ("Fern-1","T1R","T1R-17","Leaf-3")}
+     for prev in args.resume:
+-        assert (prev/"frozen.sha256").read_bytes()==manifest.read_bytes()
++        check_manifest(prev)
+         for r in map(json.loads,(prev/"worker0.jsonl").read_text().splitlines()):
+             cases[r["key"]]["arms"].remove(r["arm"])
+     jobs = [j for j in cases.values() if j["arms"]]

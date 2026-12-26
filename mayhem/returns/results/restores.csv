@@ -1,0 +1,36 @@
+key,rx,late,served,exact,mismatch,source_win,source_vis,replay_win,replay_vis
+Fern-1-5,1,0,0,1,,0,140,0,140
+Fern-1-6,1,0,0,1,,1,349,1,349
+Fern-1-7,1,0,0,0,vis approaches commands,0,459,0,496
+Fern-1-8,1,0,0,1,,0,409,0,409
+Fern-1-9,1,0,0,1,,0,147,0,147
+Fern-1-11,0,1,1,0,vis approaches fifth commands,1,1023,1,2412
+Fern-1-15,0,1,1,0,vis approaches fifth commands,1,878,1,342
+Fern-2-2,0,1,1,0,won vis approaches fifth commands,0,1494,1,2198
+Fern-2-4,0,1,1,0,vis approaches fifth commands,1,723,1,457
+Fern-2-6,1,0,0,1,,1,183,1,183
+Fern-2-7,1,0,0,1,,0,99,0,99
+Fern-2-8,1,0,0,1,,1,178,1,178
+Leaf-1-7,1,0,0,1,,1,179,1,179
+Leaf-1-8,1,0,0,1,,1,361,1,361
+Leaf-1-9,1,0,0,1,,0,425,0,425
+Leaf-1-10,1,0,0,1,,0,99,0,99
+Leaf-1-11,1,0,0,1,,1,277,1,277
+Leaf-1-12,1,0,0,1,,1,296,1,296
+Leaf-2-1,0,1,1,0,won vis fifth commands,1,738,0,571
+Leaf-2-6,0,1,1,0,vis approaches fifth commands,1,1213,1,877
+Leaf-2-11,1,0,0,0,commands,0,99,0,99
+Leaf-2-12,1,0,0,1,,0,283,0,283
+Moss-1-4,0,1,1,0,vis approaches fifth commands,0,1897,0,593
+Moss-1-7,1,0,0,1,,0,99,0,99
+Moss-1-8,1,0,0,1,,0,99,0,99
+Moss-1-9,1,0,0,1,,1,168,1,168
+Moss-1-10,1,0,0,1,,0,99,0,99
+Moss-1-11,1,0,0,1,,1,370,1,370
+Moss-1-12,1,0,0,1,,0,558,0,558
+Moss-1-16,0,1,1,0,won vis approaches fifth commands,1,1069,0,4798
+Moss-2-2,0,1,1,0,vis approaches fifth commands,1,1415,1,2043
+Moss-2-6,0,1,1,0,vis approaches commands,0,1044,0,1262
+Moss-2-8,0,1,1,0,vis approaches fifth commands,1,953,1,1070
+Moss-2-9,1,0,0,1,,1,296,1,296
+Moss-2-10,1,0,0,1,,0,99,0,99

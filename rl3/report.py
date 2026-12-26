@@ -7,7 +7,6 @@ import os
 from collections import Counter, defaultdict
 from pathlib import Path
 from statistics import median
-import sys
 
 from controllers import act, random_delay, FIXED, HEIGHTS, DRAWS, SEED
 

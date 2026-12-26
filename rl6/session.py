@@ -54,7 +54,7 @@ class Match:
         self.first = self.served = self.entered = None
         self.last_id = self.last_vi = self.last_action = None
 
-    def summary(self,vi):
+    def summary(self):
         rate = (self.frames-1)/max(.001,clock()-self.first)
         n = max(1,self.decisions)
         say(f"POINT {self.points}  returns {self.returns}  misses {self.misses}  swings {self.swings}/{self.armed}"
@@ -165,7 +165,7 @@ class Match:
             self.rally(vi,p,hitter)
             if p==10 and self.previous==9:
                 self.points += 1
-                self.summary(vi)
+                self.summary()
                 if self.points==limit:
                     self.finish(f"COMPLETE  {self.frames} frames  {self.polls} checked polls  {self.serve_count} tosses  {self.matches} matches")
                     return

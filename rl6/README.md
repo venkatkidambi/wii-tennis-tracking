@@ -3,13 +3,13 @@
 From Terminal at the repository root on the configured Mac, run
 
 ```sh
-rtk proxy python3 -B -u -m rl6.run
+rtk proxy ./tennis play
 ```
 
 Dolphin opens its native render window at 1× speed. Leave the guest controls alone. Menu navigation takes about 55 seconds. The current terminal prints a live summary. Close the game window to stop. For a second Terminal window and a bounded run using the same policy, run
 
 ```sh
-rtk proxy python3 -B -u -m rl6.run --terminal --points 14
+rtk proxy ./tennis play --terminal --points 14
 ```
 
 The optional Terminal mirror uses a temporary named pipe. Closing that window leaves Dolphin running. The script stores no gameplay frames, videos or decision traces. Each launch uses the RL-0 isolated profile and sparse SD placeholder under `build/rl0/run.*`. The existing USA Rev 1 disc, Metal build, RL-1 extension, RL-3 seal and RL-4 native inference library and best weights are required. [The original seal check](../rl5/frozen.py) verifies the dependencies before launching. The loaded checkpoint is `build/rl4/training/best.ckpt` from episode 1,920.

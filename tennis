@@ -4,41 +4,51 @@ set -eu
 cd "$(dirname "$0")"
 
 setup() {
-    sh scripts/verify-vision.sh
     (cd checkpoints/rl4 && shasum -a 256 -c SHA256SUMS)
-    test -f build/rl1/rl1_vision.so || sh rl1/build.sh
     if ! test -f build/rl4/dqn.dylib || ! test -f build/rl4/tile.dylib; then
         sh rl4/build.sh
+    elif ! test -f build/rl1/rl1_vision.so; then
+        sh rl1/build.sh
+    else
+        sh scripts/verify-vision.sh
     fi
-    python3 -B -m scripts.checkpoints --install
+    python3 -B -m scripts.checkpoints "$1"
 }
 
-case "${1:-help}" in
-    setup) setup ;;
-    track) shift; exec sh live/launch.sh "${1:-play}" ;;
-    play) shift; setup; exec python3 -B -u -m rl6.run "$@" ;;
+usage() {
+    echo "Usage: ./tennis setup | track [play|demo|manual] | play [--points N] [--terminal] | train [name] | resume name | check [--full]"
+    exit "$1"
+}
+
+mode=${1:-help}
+if [ "$#" -gt 0 ]; then shift; fi
+[ "$mode" = play ] || [ "$#" -le 1 ] || usage 2
+case "$mode" in
+    help|-h|--help) usage 0 ;;
+    play) setup --live; exec python3 -B -u -m rl6.run "$@" ;;
+    setup) [ "$#" -eq 0 ] || usage 2; setup --install ;;
+    track) exec sh live/launch.sh "${1:-play}" ;;
     train|resume)
-        setup
-        mode=$1
-        name=${2:-}
+        name=${1:-}
         if [ "$mode" = train ] && [ -z "$name" ]; then name=$(date +%Y%m%d-%H%M%S); fi
         case "$name" in
             ""|.*|*[!a-zA-Z0-9_-]*) echo "Expected a run name with letters, digits, _ or -" >&2; exit 2 ;;
         esac
         output="build/rl4/runs/$name"
         echo "$mode $output"
-        for boot in T1 T2 T3 T4 V1 V2; do
-            test -s "build/rl3/library/$boot/manifest.json" || { echo "Missing RL-3 library for $boot" >&2; exit 1; }
-        done
         if [ "$mode" = resume ]; then
             test -s "$output/latest.ckpt" || { echo "No completed validation in $output" >&2; exit 1; }
             set -- --resume
         else
+            test ! -e "$output" || { echo "Run already exists: $output" >&2; exit 1; }
             set --
         fi
+        for boot in T1 T2 T3 T4 V1 V2; do
+            test -s "build/rl3/library/$boot/manifest.json" || { echo "Missing RL-3 library for $boot" >&2; exit 1; }
+        done
+        setup --install
         test -s build/rl4/benchmark.csv || python3 -B -u -m rl4.bench
         exec python3 -B -u -m rl4.train --terminal --output "$output" "$@" ;;
-    check) shift; setup; exec sh scripts/regression.sh "$@" ;;
-    *) echo "Usage: ./tennis setup | track [play|demo|manual] | play [--points N] [--terminal] | train [name] | resume name | check [--full]"
-       test "${1:-help}" = help ;;
+    check) setup --install; exec sh scripts/regression.sh "$@" ;;
+    *) usage 2 ;;
 esac

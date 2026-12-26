@@ -6,7 +6,9 @@
 
 Use a graphical macOS session with the existing Felk Metal build, game, Python 3.14, RL-1 vision extension and original RL-3 library. The six required boot directories are `build/rl3/library/{T1,T2,T3,T4,V1,V2}`. The build checks the frozen tracker and compiles two small ARM64 libraries with Apple Clang. It reuses the existing vision extension if present. No Python packages need to be installed.
 
-Run from the repository root, choosing a fresh output directory.
+Run `rtk proxy ./tennis train trial01` from the repository root with a fresh run name. The launcher uses `build/rl4/runs/trial01` and benchmarks the workers if needed. Use `rtk proxy ./tennis resume trial01` after an interruption.
+
+For individual checks or a custom output directory, use the underlying commands.
 
 ```sh
 rtk proxy sh rl4/build.sh

@@ -3,15 +3,12 @@ import csv
 import gzip
 import io
 import json
-from pathlib import Path
 import sys
 
-from rl4.checkpoint import State
-from rl4.common import ROOT, CAP
-from rl5.frozen import verify
+from rl5.frozen import ROOT, BEST, CONFIG, verify
 
 release = ROOT/"checkpoints/rl4"
-run = ROOT/"build/rl4/training"
+run = (ROOT/BEST).parent
 
 
 def install(path,data):
@@ -24,14 +21,20 @@ def install(path,data):
         raise SystemExit(f"Different local release asset, left untouched: {path}")
 
 
-def main():
-    log = gzip.decompress((ROOT/"rl4/results/episodes.csv.gz").read_bytes())
-    if "--install" in sys.argv:
-        install(ROOT/"build/rl3/frozen.json",(ROOT/"rl3/results/V1/frozen.json").read_bytes())
-        install(run/"episodes.csv",log)
-        for path in release.glob("*.ckpt"):
-            install(run/path.name,path.read_bytes())
+def main(mode=None):
+    if mode in ("--install","--live"):
+        install(ROOT/CONFIG,(ROOT/"rl3/results/V1/frozen.json").read_bytes())
+        install(ROOT/BEST,(release/"best.ckpt").read_bytes())
     verify()
+    if mode=="--live":
+        return
+
+    from rl4.checkpoint import State
+    from rl4.common import CAP
+    log = gzip.decompress((ROOT/"rl4/results/episodes.csv.gz").read_bytes())
+    if mode=="--install":
+        install(run/"episodes.csv",log)
+        install(run/"latest.ckpt",(release/"latest.ckpt").read_bytes())
     keys = []
     for i in range(1,5):
         manifest = json.loads((ROOT/f"rl3/results/T{i}/manifest.json").read_text())
@@ -57,4 +60,6 @@ def main():
 
 
 if __name__=="__main__":
-    main()
+    if sys.argv[1:] not in ([],["--install"],["--live"]):
+        raise SystemExit("Use --install, --live or no arguments to audit")
+    main(*sys.argv[1:])

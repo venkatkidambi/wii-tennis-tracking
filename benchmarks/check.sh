@@ -3,7 +3,7 @@
 set -eu
 cd "$(dirname "$0")/.."
 sh live/build.sh
-work=$(mktemp -d "$PWD/build/live/check.XXXXXXXX")
+work=$(mktemp -d "${1:-$PWD/build/live}/check.XXXXXXXX")
 /usr/bin/clang++ -std=c++17 -O3 -arch arm64 -Ivision benchmarks/interface.cpp build/live/tracker.o -o "$work/interface"
 "$work/interface"
 echo "Standalone C++ interface passed"
@@ -30,4 +30,5 @@ done
 echo "M8 tables match"
 python3 -B benchmarks/replay.py > "$work/replay.csv"
 cmp benchmarks/expected.csv "$work/replay.csv"
-echo "All 60 archived sequences match. Results in $work"
+echo "All 60 archived sequences match."
+if [ "$#" -eq 0 ]; then echo "Results in $work"; fi

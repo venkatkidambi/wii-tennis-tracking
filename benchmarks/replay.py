@@ -1,6 +1,5 @@
 """Compare native outputs on the archived RGB streams. No camera or memory files."""
 import argparse
-import csv
 import hashlib
 import math
 from pathlib import Path
